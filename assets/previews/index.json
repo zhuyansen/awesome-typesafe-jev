@@ -49,6 +49,16 @@
   "file": "Mushroom-Systems__lichen-v1.jpg",
   "still": "Mushroom-Systems__lichen-v1.jpg"
  },
+ "OmniJev/Flide": {
+  "repo": "OmniJev/Flide",
+  "url": "https://raw.githubusercontent.com/OmniJev/Flide/HEAD/examples/answers.gif",
+  "alt": "An email and its eight answers, all from one forward pass",
+  "score": 2.5,
+  "type": "image/gif",
+  "bytes": 60167,
+  "file": "OmniJev__Flide.gif",
+  "still": "OmniJev__Flide.jpg"
+ },
  "Seheta/netizen": {
   "repo": "Seheta/netizen",
   "url": "https://raw.githubusercontent.com/Seheta/netizen/HEAD/docs/header.webp",
