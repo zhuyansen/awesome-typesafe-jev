@@ -199,6 +199,16 @@
   "file": "jmagly__aiwg.jpg",
   "still": "jmagly__aiwg.jpg"
  },
+ "logicore-code/TraceCell": {
+  "repo": "logicore-code/TraceCell",
+  "url": "https://raw.githubusercontent.com/logicore-code/TraceCell/HEAD/docs/images/workbench.png",
+  "alt": "TraceCell 证据账本工作台：五类单据的证据账本",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 582261,
+  "file": "logicore-code__TraceCell.jpg",
+  "still": "logicore-code__TraceCell.jpg"
+ },
  "mmornati/system-one-router": {
   "repo": "mmornati/system-one-router",
   "url": "https://raw.githubusercontent.com/mmornati/system-one-router/HEAD/docs/dashboard.png",
