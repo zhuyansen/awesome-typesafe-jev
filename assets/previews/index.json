@@ -39,6 +39,16 @@
   "file": "Arindam200__fr.gif",
   "still": "Arindam200__fr.jpg"
  },
+ "Enntity/sparkscore": {
+  "repo": "Enntity/sparkscore",
+  "url": "https://raw.githubusercontent.com/Enntity/sparkscore/HEAD/docs/assets/demo-inbox.gif",
+  "alt": "Support tickets routed live: team, urgency, refund under the policy and needs-a-",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 3949276,
+  "file": "Enntity__sparkscore.gif",
+  "still": "Enntity__sparkscore.jpg"
+ },
  "Mushroom-Systems/lichen-v1": {
   "repo": "Mushroom-Systems/lichen-v1",
   "url": "https://raw.githubusercontent.com/Mushroom-Systems/lichen-v1/HEAD/docs/images/stop-sign.jpg",
