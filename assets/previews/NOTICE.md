@@ -25,6 +25,7 @@ authors and stay under the license of the project they come from. To have one re
 | `mmornati__system-one-router.jpg` | [mmornati/system-one-router](https://github.com/mmornati/system-one-router) | Apache-2.0 | [source](https://raw.githubusercontent.com/mmornati/system-one-router/HEAD/docs/dashboard.png) |
 | `Mushroom-Systems__lichen-v1.jpg` | [Mushroom-Systems/lichen-v1](https://github.com/Mushroom-Systems/lichen-v1) | MIT | [source](https://raw.githubusercontent.com/Mushroom-Systems/lichen-v1/HEAD/docs/images/stop-sign.jpg) |
 | `OmniJev__Flide.gif` | [OmniJev/Flide](https://github.com/OmniJev/Flide) | Apache-2.0 | [source](https://raw.githubusercontent.com/OmniJev/Flide/HEAD/examples/answers.gif) |
+| `raydocs__egolite-jev.jpg` | [raydocs/egolite-jev](https://github.com/raydocs/egolite-jev) | MIT | [source](https://raw.githubusercontent.com/raydocs/egolite-jev/HEAD/docs/compare.png) |
 | `sedum-dev__sedum.gif` | [sedum-dev/sedum](https://github.com/sedum-dev/sedum) | MIT | [source](https://raw.githubusercontent.com/sedum-dev/sedum/HEAD/docs/assets/demo.gif) |
 | `Seheta__netizen.jpg` | [Seheta/netizen](https://github.com/Seheta/netizen) | MIT | [source](https://raw.githubusercontent.com/Seheta/netizen/HEAD/docs/header.webp) |
 | `shashikantdev3__decision-models-lab.jpg` | [shashikantdev3/decision-models-lab](https://github.com/shashikantdev3/decision-models-lab) | MIT | [source](https://raw.githubusercontent.com/shashikantdev3/decision-models-lab/HEAD/docs/screenshots/desk-1440-light.png) |

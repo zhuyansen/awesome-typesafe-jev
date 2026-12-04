@@ -229,6 +229,16 @@
   "file": "mmornati__system-one-router.jpg",
   "still": "mmornati__system-one-router.jpg"
  },
+ "raydocs/egolite-jev": {
+  "repo": "raydocs/egolite-jev",
+  "url": "https://raw.githubusercontent.com/raydocs/egolite-jev/HEAD/docs/compare.png",
+  "alt": "Chrome vs Playwright vs ego-lite vs ego-lite + Jev",
+  "score": -0.15,
+  "type": "image/png",
+  "bytes": 83230,
+  "file": "raydocs__egolite-jev.jpg",
+  "still": "raydocs__egolite-jev.jpg"
+ },
  "sedum-dev/sedum": {
   "repo": "sedum-dev/sedum",
   "url": "https://raw.githubusercontent.com/sedum-dev/sedum/HEAD/docs/assets/demo.gif",
