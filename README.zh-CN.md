@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-基于 **TypeSafe Jev** 决策模型的开源项目:Agent 与电脑操作、开发者工具、SDK 与 MCP、分类与业务应用、开源复现。共 351 个仓库,每个都由 [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+基于 **TypeSafe Jev** 决策模型的开源项目:Agent 与电脑操作、开发者工具、SDK 与 MCP、分类与业务应用、开源复现。共 352 个仓库,每个都由 [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/typesafe-jev/](https://agentskillshub.top/best/typesafe-jev/)** · 每 8 小时刷新
 
@@ -33,7 +33,7 @@
 <td align="center" valign="top" width="33%"><b>🤖 Agent 与电脑操作</b><br><sub>34 个仓库</sub><br><br><a href="https://github.com/0x7067/jev-browse"><img src="assets/previews/0x7067__jev-browse.gif" width="260" alt="0x7067/jev-browse"></a><br><sub>会动手的 Agent:浏览器与电脑操作、游戏、任务执行。</sub><br><a href="#type-agent"><b>查看列表 →</b></a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><b>🧩 开发者工具</b><br><sub>93 个仓库</sub><br><br><a href="https://github.com/Arindam200/fr"><img src="assets/previews/Arindam200__fr.gif" width="260" alt="Arindam200/fr"></a><br><sub>编程 Agent 插件、代码搜索与审查、模型路由、上下文压缩。</sub><br><a href="#type-devtool"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🧩 开发者工具</b><br><sub>94 个仓库</sub><br><br><a href="https://github.com/adityajha2005/decisionkit"><img src="assets/previews/adityajha2005__decisionkit.gif" width="260" alt="adityajha2005/decisionkit"></a><br><sub>编程 Agent 插件、代码搜索与审查、模型路由、上下文压缩。</sub><br><a href="#type-devtool"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🔌 SDK、MCP 与接口</b><br><sub>45 个仓库</sub><br><br><a href="https://github.com/dongxinsuperman/jev-phone"><img src="assets/previews/dongxinsuperman__jev-phone.gif" width="260" alt="dongxinsuperman/jev-phone"></a><br><sub>调用 Jev 的客户端库、MCP 服务和本地接口。</sub><br><a href="#type-sdk"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🏷 分类与业务应用</b><br><sub>18 个仓库</sub><br><br><a href="https://github.com/zzsong1023/jev-market-reflex"><img src="assets/previews/zzsong1023__jev-market-reflex.gif" width="260" alt="zzsong1023/jev-market-reflex"></a><br><sub>文档分类、财税、交易、工单分诊。</sub><br><a href="#type-business"><b>查看列表 →</b></a></td>
 </tr>
@@ -48,7 +48,7 @@
 - [🧱 综合框架](#type-general) (73)
 - [🔁 开源替代与复现](#type-replica) (70)
 - [🤖 Agent 与电脑操作](#type-agent) (34)
-- [🧩 开发者工具](#type-devtool) (93)
+- [🧩 开发者工具](#type-devtool) (94)
 - [🔌 SDK、MCP 与接口](#type-sdk) (45)
 - [🏷 分类与业务应用](#type-business) (18)
 - [💬 聊天与个人应用](#type-consumer) (18)
@@ -102,24 +102,24 @@
 |---|---:|---|---|
 | [nokia-applied-research/AnyJev](https://github.com/nokia-applied-research/AnyJev) | 1.7k | 将任意 LLM 转为 Jev 风格决策模型：类型化决策、真实概率、无需训练。持续更新，欢迎提交 issue 和 PR。 | [SAFE](https://agentskillshub.top/skill/nokia-applied-research/AnyJev/) |
 | [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | 1.4k | 基于Jev的模型路由、记忆、压缩、skill选择及Hermes agents的电脑和浏览器操作（支持Claude Code和Codex） | [SAFE](https://agentskillshub.top/skill/kerpopule/hermes-jev-skills/) |
-| [datawhalechina/jev-cookbook](https://github.com/datawhalechina/jev-cookbook) | 711 | Jev 入门：用 Jupyter Notebook 实验问题原语、实战配方、语音智能家居、模型评测与本地微调，了解 System One 判断模型开发范式 | [SAFE](https://agentskillshub.top/skill/datawhalechina/jev-cookbook/) |
+| [datawhalechina/jev-cookbook](https://github.com/datawhalechina/jev-cookbook) | 713 | Jev 入门：用 Jupyter Notebook 实验问题原语、实战配方、语音智能家居、模型评测与本地微调，了解 System One 判断模型开发范式 | [SAFE](https://agentskillshub.top/skill/datawhalechina/jev-cookbook/) |
 | [jkudish/jev-mcp](https://github.com/jkudish/jev-mcp) | 601 | 将 TypeSafe 的 Jev 模型提供的快速、低成本、类型化判断作为 MCP 工具。 | [SAFE](https://agentskillshub.top/skill/jkudish/jev-mcp/) |
-| [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova) | 588 | 用于生成式 LEGO 模型构建的 agent 工具，基于 Astra 和 Opus 5.5，由 Jev 驱动 | [SAFE](https://agentskillshub.top/skill/anteloc/ldraw-nova/) |
+| [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova) | 589 | 用于生成式 LEGO 模型构建的 agent 工具，基于 Astra 和 Opus 5.5，由 Jev 驱动 | [SAFE](https://agentskillshub.top/skill/anteloc/ldraw-nova/) |
 | [superagents-lab/jev-search](https://github.com/superagents-lab/jev-search) | 566 | 使用 TypeSafe 的 Jev 搜索网页：来源选择、查询理解和相关性排序。基于 Search1API 构建。 | [SAFE](https://agentskillshub.top/skill/superagents-lab/jev-search/) |
 | [TianyuCodings/JevHarness](https://github.com/TianyuCodings/JevHarness) | 562 | 由 LLM 编写的特定任务 Jev harness，支持完整轨迹奖励反思和 GEPA 演化。 | [SAFE](https://agentskillshub.top/skill/TianyuCodings/JevHarness/) |
 | [dabit3/jev-experiments](https://github.com/dabit3/jev-experiments) | 415 | Jev 实验：Devin 构建的延迟演示。每个应用有独立顶层目录、README、TESTING.md 和截图。 | [SAFE](https://agentskillshub.top/skill/dabit3/jev-experiments/) |
 | [kitze/unclutter](https://github.com/kitze/unclutter) | 397 | WXT 浏览器扩展：基于 Jev 清除页面杂乱内容，支持可复用模板规则。 | [SAFE](https://agentskillshub.top/skill/kitze/unclutter/) |
 | [sutro-sh/jev-align](https://github.com/sutro-sh/jev-align) | 324 | 使用 Jev 和 GEPA 基于人工反馈构建校准的 AI Functions。 | [SAFE](https://agentskillshub.top/skill/sutro-sh/jev-align/) |
 | [RomanSlack/jev-drone](https://github.com/RomanSlack/jev-drone) | 307 | 在 MuJoCo 中，仅用摄像头的自主无人机，由小型判断模型（TypeSafe Jev）以 2.5Hz 参与闭环 | [SAFE](https://agentskillshub.top/skill/RomanSlack/jev-drone/) |
-| [libingzheren/Jev-Mem](https://github.com/libingzheren/Jev-Mem) | 293 | Jev-Mem：由 System-One 控制的智能体记忆 | [SAFE](https://agentskillshub.top/skill/libingzheren/Jev-Mem/) |
+| [libingzheren/Jev-Mem](https://github.com/libingzheren/Jev-Mem) | 294 | Jev-Mem：由 System-One 控制的智能体记忆 | [SAFE](https://agentskillshub.top/skill/libingzheren/Jev-Mem/) |
 | [monteduro/killmyidea](https://github.com/monteduro/killmyidea) | 282 | 描述你的创业想法。Jev 决定：放弃、改进还是发布。 | [SAFE](https://agentskillshub.top/skill/monteduro/killmyidea/) |
 | [disler/ten-levels-of-jev](https://github.com/disler/ten-levels-of-jev) | 280 | Jev的十个层级：从一个聪明的if语句，到会自行调用Jev的编码agent | [SAFE](https://agentskillshub.top/skill/disler/ten-levels-of-jev/) |
 | [Sheltercosmo/jev4pg](https://github.com/Sheltercosmo/jev4pg) | 262 | 基于 JEV 的自然语言转 SQL 性能良好，PostgreSQL(PG) 语义算子覆盖完善；可复用证据、原生执行、并行计划和可解释嵌入正在开发预览中。 | [SAFE](https://agentskillshub.top/skill/Sheltercosmo/jev4pg/) |
 | [jmagly/aiwg](https://github.com/jmagly/aiwg) | 234 | Claude Code、Codex、Copilot、Cursor的上下文和工作流，含agent、skill、规则、MCP、SDLC、会话记忆及Jev决策支持 | [SAFE](https://agentskillshub.top/skill/jmagly/aiwg/) |
-| [HarnessRouter/SystemOneHarness](https://github.com/HarnessRouter/SystemOneHarness) | 210 | System One 模型的运行框架。在本地或通过 HarnessRouter.ai 运行 Jev 等 System One 模型。 | [SAFE](https://agentskillshub.top/skill/HarnessRouter/SystemOneHarness/) |
+| [HarnessRouter/SystemOneHarness](https://github.com/HarnessRouter/SystemOneHarness) | 211 | System One 模型的运行框架。在本地或通过 HarnessRouter.ai 运行 Jev 等 System One 模型。 | [SAFE](https://agentskillshub.top/skill/HarnessRouter/SystemOneHarness/) |
+| [disler/pi-durable-news-agent](https://github.com/disler/pi-durable-news-agent) | 192 | 主动运行的 pi-durable 新闻 agent，按 cron 定时扫描并用 jev 将每条新闻分为 Hype、Facts、Signal。支持 Mac、常开… | [SAFE](https://agentskillshub.top/skill/disler/pi-durable-news-agent/) |
 | [ThinkFlowLab/system1-agents](https://github.com/ThinkFlowLab/system1-agents) | 191 | System 1决策模型（Jev、Laya、Cua-S1）：agent的大脑，用于浏览器、电脑、游戏和机器人操作 | [SAFE](https://agentskillshub.top/skill/ThinkFlowLab/system1-agents/) |
 | [jexp/neo4jev](https://github.com/jexp/neo4jev) | 190 | Typesafe.ai System One Model Jev 使用邻接关系分类器遍历 Neo4j 图 | [SAFE](https://agentskillshub.top/skill/jexp/neo4jev/) |
-| [disler/pi-durable-news-agent](https://github.com/disler/pi-durable-news-agent) | 187 | 主动运行的 pi-durable 新闻 agent，按 cron 定时扫描并用 jev 将每条新闻分为 Hype、Facts、Signal。支持 Mac、常开… | [SAFE](https://agentskillshub.top/skill/disler/pi-durable-news-agent/) |
 | [artemnovitckii/creator-lab](https://github.com/artemnovitckii/creator-lab) | 181 | 使用 Apify、Jev 和 Fireworks 或 Groq 研究 Instagram Reel 脚本。自备密钥，比较开头并记录模式。 | [SAFE](https://agentskillshub.top/skill/artemnovitckii/creator-lab/) |
 | [uehaj/sys1grep](https://github.com/uehaj/sys1grep) | 157 | 按语义跨语言 grep。TypeSafe Jev 为每行评分，支持用 AND/OR/NOT 组合语义；可用日语搜英语，也可反向搜索。 | [SAFE](https://agentskillshub.top/skill/uehaj/sys1grep/) |
 | [CTNicholas/jev-workflow-builder](https://github.com/CTNicholas/jev-workflow-builder) | 153 | Jev 工作流构建器：用 Liveblocks 实现多人工作流，连接 Jev 与 LLM，调用 REST API 并预览测试运行。 | [SAFE](https://agentskillshub.top/skill/CTNicholas/jev-workflow-builder/) |
@@ -139,7 +139,7 @@
 | [AboveColin/HA-Jev](https://github.com/AboveColin/HA-Jev) | 92 | 向你的房子提问，获取数字。TypeSafe Jev 的 Home Assistant 集成：类型化答案传感器、四个自动化动作和 Assist 对话代理。 | [SAFE](https://agentskillshub.top/skill/AboveColin/HA-Jev/) |
 | [AustinAWay/Working-Memory-Jev](https://github.com/AustinAWay/Working-Memory-Jev) | 83 | 帮助教育者检查文本是否让学习者同时处理过多概念或关系。基于真实 Jev API 提供分组、来源关联和认知负荷变化建议；属实验性工具，数值未经验证。 | [SAFE](https://agentskillshub.top/skill/AustinAWay/Working-Memory-Jev/) |
 | [HITsz-TMG/JevEmbed](https://github.com/HITsz-TMG/JevEmbed) | 81 | JevEmbed：用你选择的嵌入模型进行选择、评分和判断，把嵌入转化为决策。 | [SAFE](https://agentskillshub.top/skill/HITsz-TMG/JevEmbed/) |
-| [RenaGao/jev-dataops](https://github.com/RenaGao/jev-dataops) | 74 | 开源的 JEV 驱动工作台，用于流式数据筛选、质量评估、自动 LoRA 训练和留出模型评估。 | [SAFE](https://agentskillshub.top/skill/RenaGao/jev-dataops/) |
+| [RenaGao/jev-dataops](https://github.com/RenaGao/jev-dataops) | 75 | 开源的 JEV 驱动工作台，用于流式数据筛选、质量评估、自动 LoRA 训练和留出模型评估。 | [SAFE](https://agentskillshub.top/skill/RenaGao/jev-dataops/) |
 | [mizchi/jev-playground](https://github.com/mizchi/jev-playground) | 74 | 从 MoonBit 使用 Jev 的 playground：返回类型化概率决策。含 API 客户端、CLI、五子棋对战、GIF 生成和决策模式示例。 | [SAFE](https://agentskillshub.top/skill/mizchi/jev-playground/) |
 | [achimala/jev-paint](https://github.com/achimala/jev-paint) | 68 | 使用 Jev 创作艺术作品！ | [SAFE](https://agentskillshub.top/skill/achimala/jev-paint/) |
 | [bilune/jev-design](https://github.com/bilune/jev-design) | 64 | 模型能设计仪表盘吗？Jev 根据一句话简介运行时生成整套设计系统的控制台。 | [SAFE](https://agentskillshub.top/skill/bilune/jev-design/) |
@@ -160,7 +160,7 @@
 | [goodrahstar/pdf-race](https://github.com/goodrahstar/pdf-race) | 14 | Docling → Jev、Docling → Gemini 3.8 Flash 与 Gemini 直接读取 PDF：相同文档、统一计时，以 arXiv 元数… | [SAFE](https://agentskillshub.top/skill/goodrahstar/pdf-race/) |
 | [ai4curation/jevotron](https://github.com/ai4curation/jevotron) | 13 | CLI 优先的结构化文件和文本字段级异常检测，由 Jev 驱动 | [SAFE](https://agentskillshub.top/skill/ai4curation/jevotron/) |
 | [backant-io/jevelry](https://github.com/backant-io/jevelry) | 13 | 使用 Jev 制定并跟踪所有决策 | [SAFE](https://agentskillshub.top/skill/backant-io/jevelry/) |
-| [usail-hkust/JevLight](https://github.com/usail-hkust/JevLight) | 11 | 基于 Jev 的 CityFlow 交通信号控制，结构化决定相位和绿灯时长。 | [SAFE](https://agentskillshub.top/skill/usail-hkust/JevLight/) |
+| [usail-hkust/JevLight](https://github.com/usail-hkust/JevLight) | 12 | 基于 Jev 的 CityFlow 交通信号控制，结构化决定相位和绿灯时长。 | [SAFE](https://agentskillshub.top/skill/usail-hkust/JevLight/) |
 | [Jalil-g/Immune-Harness](https://github.com/Jalil-g/Immune-Harness) | 10 | Immune Harness 是 AI agent 安全层，执行前检查工具调用并拦截风险调用。Jev 发现新攻击后编写或改写策略，测试后上线。 | [SAFE](https://agentskillshub.top/skill/Jalil-g/Immune-Harness/) |
 | [scale-venture-partners/riff](https://github.com/scale-venture-partners/riff) | 9 | 小巧快速的文本检查器：采用 Ruff 风格规则代码，由 TypeSafe 的 Jev 模型支持 | [SAFE](https://agentskillshub.top/skill/scale-venture-partners/riff/) |
 | [lookski/openjev](https://github.com/lookski/openjev) | 8 | 开放决策引擎：本地 LLM 或 OpenAI 兼容 API，类型安全回答与原始 softmax 概率。微信/QQ/Telegram 追人雷达：结论及下一步建议。 | [SAFE](https://agentskillshub.top/skill/lookski/openjev/) |
@@ -193,22 +193,22 @@
 | [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya) | 1.5k | 本地运行 Laya、decider、NLI、GLiClass 决策模型，提供兼容 TypeSafe 的 API；使用 Ollama。 | [SAFE](https://agentskillshub.top/skill/ollaya-dev/ollaya/) |
 | [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike) | 1.4k | 训练小模型从变化的文本选项中选择并输出各项概率；Jevlike与Jev输入输出形状相同。演示：同一注意力头可为图像控制器按钮评分 | [SAFE](https://agentskillshub.top/skill/vinnylarouge/jevlike/) |
 | [receptron/laya](https://github.com/receptron/laya) | 1.1k | 在 Node.js / TypeScript 中通过 ONNX Runtime 运行开源的 Jev 兼容 System-1 决策模型 Laya | [SAFE](https://agentskillshub.top/skill/receptron/laya/) |
-| [mode-io/vllm-jev](https://github.com/mode-io/vllm-jev) | 1.0k | 为 Jev decision models 提供原生 vLLM 服务 | [SAFE](https://agentskillshub.top/skill/mode-io/vllm-jev/) |
-| [Rizzo-AI-Academy/rizzo-flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) | 976 | Jev 的开放本地方案：从 LLM 获取类型化决策，不生成任何 token | [SAFE](https://agentskillshub.top/skill/Rizzo-AI-Academy/rizzo-flow/) |
-| [Valen-Team/Valen](https://github.com/Valen-Team/Valen) | 960 | 训练类似 Jev 的多模态模型。System One Model，支持视觉。 | [SAFE](https://agentskillshub.top/skill/Valen-Team/Valen/) |
+| [mode-io/vllm-jev](https://github.com/mode-io/vllm-jev) | 1.1k | 为 Jev decision models 提供原生 vLLM 服务 | [SAFE](https://agentskillshub.top/skill/mode-io/vllm-jev/) |
+| [Rizzo-AI-Academy/rizzo-flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) | 977 | Jev 的开放本地方案：从 LLM 获取类型化决策，不生成任何 token | [SAFE](https://agentskillshub.top/skill/Rizzo-AI-Academy/rizzo-flow/) |
+| [Valen-Team/Valen](https://github.com/Valen-Team/Valen) | 961 | 训练类似 Jev 的多模态模型。System One Model，支持视觉。 | [SAFE](https://agentskillshub.top/skill/Valen-Team/Valen/) |
 | [wfzyx/von](https://github.com/wfzyx/von) | 917 | 开源的 System One 决策模型。低于 15ms、非自回归，可本地替代 TypeSafe Jev。 | [SAFE](https://agentskillshub.top/skill/wfzyx/von/) |
 | [razorback16/openjev](https://github.com/razorback16/openjev) | 814 | 基于 DiffusionGemma 的开放式、兼容 Jev 的 System One 决策服务器 | [SAFE](https://agentskillshub.top/skill/razorback16/openjev/) |
-| [featherless-ai/simple-jev](https://github.com/featherless-ai/simple-jev) | 661 | 将任意开放模型转换为 classifier/jev 端点 | [SAFE](https://agentskillshub.top/skill/featherless-ai/simple-jev/) |
+| [featherless-ai/simple-jev](https://github.com/featherless-ai/simple-jev) | 662 | 将任意开放模型转换为 classifier/jev 端点 | [SAFE](https://agentskillshub.top/skill/featherless-ai/simple-jev/) |
 | [OmniJev/Flide](https://github.com/OmniJev/Flide) | 595 | 面向 Jev-style 决策模型的推理引擎，速度最高比 vLLM 和 SGLang 快 9.5 倍 | [SAFE](https://agentskillshub.top/skill/OmniJev/Flide/) |
 | [taeold/djev-run](https://github.com/taeold/djev-run) | 588 | 在 Cloud Run GPU（vLLM、RTX PRO 6000）上部署实验性 DiffusionGemma-Jev 扩散模型，提供演示应用和基准测试。 | [SAFE](https://agentskillshub.top/skill/taeold/djev-run/) |
-| [Yinsongxu/LLM2Jev](https://github.com/Yinsongxu/LLM2Jev) | 495 | 将本地语言模型转为 Jev 风格的结构化决策模型，仅需预填充即可从文本和图像获取结果，无需逐 token 解码。 | [SAFE](https://agentskillshub.top/skill/Yinsongxu/LLM2Jev/) |
+| [Yinsongxu/LLM2Jev](https://github.com/Yinsongxu/LLM2Jev) | 496 | 将本地语言模型转为 Jev 风格的结构化决策模型，仅需预填充即可从文本和图像获取结果，无需逐 token 解码。 | [SAFE](https://agentskillshub.top/skill/Yinsongxu/LLM2Jev/) |
 | [PostHog/jeeves](https://github.com/PostHog/jeeves) | 475 | Jeeves：推理改进类似 Jev 的决策模型 | [SAFE](https://agentskillshub.top/skill/PostHog/jeeves/) |
 | [Zefan-Cai/Open-Jev](https://github.com/Zefan-Cai/Open-Jev) | 454 | Open-Jev-27B-v1.1：为应用提供带概率的决策，直接获取类型化概率，无需生成或解析 JSON。 | [SAFE](https://agentskillshub.top/skill/Zefan-Cai/Open-Jev/) |
 | [mohit67890/imajev](https://github.com/mohit67890/imajev) | 439 | 开源 Jev 风格决策模型：本地输入照片、应用状态和文字问题，输出校准概率。 | [SAFE](https://agentskillshub.top/skill/mohit67890/imajev/) |
 | [ekzhang/openjev-sglang](https://github.com/ekzhang/openjev-sglang) | 334 | 基于开放模型的 Jev 兼容 API 端点（仅预填充） | [SAFE](https://agentskillshub.top/skill/ekzhang/openjev-sglang/) |
 | [logan-markewich/jeff](https://github.com/logan-markewich/jeff) | 322 | 基于 GliFormer 的 TypeSafe jev 可自托管替代品。 | [SAFE](https://agentskillshub.top/skill/logan-markewich/jeff/) |
-| [togethercomputer/tev1](https://github.com/togethercomputer/tev1) | 277 | 基于 Qwen3.5 4B 微调的开放权重、受 Jev 启发的决策模型 | [SAFE](https://agentskillshub.top/skill/togethercomputer/tev1/) |
-| [jiwidi/jiwo](https://github.com/jiwidi/jiwo) | 242 | 面向延迟敏感场景的小型决策模型（jev 风格） | [SAFE](https://agentskillshub.top/skill/jiwidi/jiwo/) |
+| [togethercomputer/tev1](https://github.com/togethercomputer/tev1) | 279 | 基于 Qwen3.5 4B 微调的开放权重、受 Jev 启发的决策模型 | [SAFE](https://agentskillshub.top/skill/togethercomputer/tev1/) |
+| [jiwidi/jiwo](https://github.com/jiwidi/jiwo) | 244 | 面向延迟敏感场景的小型决策模型（jev 风格） | [SAFE](https://agentskillshub.top/skill/jiwidi/jiwo/) |
 | [SiliconLabAI/OpenJev](https://github.com/SiliconLabAI/OpenJev) | 187 | 开源 Jev | [SAFE](https://agentskillshub.top/skill/SiliconLabAI/OpenJev/) |
 | [tinnel123666888/OmniJev](https://github.com/tinnel123666888/OmniJev) | 178 | OmniJev：一次前向传播、无需生成token，回答图像、视频、屏幕和机器人场景问题并提供校准概率 | [SAFE](https://agentskillshub.top/skill/tinnel123666888/OmniJev/) |
 | [kshetrajna12/reflex](https://github.com/kshetrajna12/reflex) | 177 | 小型开放式决策模型：状态+类型化问题→校准概率。基于Qwen3.5复现Jev / System One。 | [SAFE](https://agentskillshub.top/skill/kshetrajna12/reflex/) |
@@ -221,7 +221,7 @@
 | [mmastrac/djev](https://github.com/mmastrac/djev) | 120 | DiffusionGemma 的 Jev 风格结构化决策：vLLM PR 57250 中的示例服务器 | [SAFE](https://agentskillshub.top/skill/mmastrac/djev/) |
 | [1Panel-dev/laya-server](https://github.com/1Panel-dev/laya-server) | 111 | Laya 结构化决策模型的自托管 API 和 Web 界面，兼容 TypeSafe Jev API 格式。 | [SAFE](https://agentskillshub.top/skill/1Panel-dev/laya-server/) |
 | [lyuyiqi/open-jev-fast](https://github.com/lyuyiqi/open-jev-fast) | 93 | Open-Jev-27B 推理后端，支持融合 CUDA 内核、前缀树和 CUDA Graphs（B300，bf16） | [SAFE](https://agentskillshub.top/skill/lyuyiqi/open-jev-fast/) |
-| [tomerglick57/Jevstiller](https://github.com/tomerglick57/Jevstiller) | 88 | 将重复的 Jev 分类任务即时提炼到本地模型中，答案一致，运行在你的硬件上。 | [SAFE](https://agentskillshub.top/skill/tomerglick57/Jevstiller/) |
+| [tomerglick57/Jevstiller](https://github.com/tomerglick57/Jevstiller) | 89 | 将重复的 Jev 分类任务即时提炼到本地模型中，答案一致，运行在你的硬件上。 | [SAFE](https://agentskillshub.top/skill/tomerglick57/Jevstiller/) |
 | [bnsd55/jevmlx](https://github.com/bnsd55/jevmlx) | 79 | 适用于 Apple Silicon 上任意 MLX 模型的 Jev 风格并行约束决策，一次前向传播生成类型化、符合 schema 的 JSON。 | [SAFE](https://agentskillshub.top/skill/bnsd55/jevmlx/) |
 | [bladedevoff/stuntd](https://github.com/bladedevoff/stuntd) | 77 | 学习应用类型化 LLM 决策并用 Laya head 响应的本地代理，兼容 Jev 和 OpenAI。 | [CAUTION](https://agentskillshub.top/skill/bladedevoff/stuntd/) |
 | [alanhuangyoo/OpenJev](https://github.com/alanhuangyoo/OpenJev) | 76 | OpenJev：Jev 的开源本地替代方案。System-One 决策模型：输入类型化问题，输出校准概率；支持通用决策和浏览器 agent 步骤。 | [SAFE](https://agentskillshub.top/skill/alanhuangyoo/OpenJev/) |
@@ -275,14 +275,14 @@
 | [Sac-Y/Jev-cu](https://github.com/Sac-Y/Jev-cu) | 634 | Jev-cu：Jev通过界面文字选择操作，Codex Computer Use执行，本地策略拦截敏感操作；不传截图。 | [SAFE](https://agentskillshub.top/skill/Sac-Y/Jev-cu/) |
 | [rmalde/minecraft-agent](https://github.com/rmalde/minecraft-agent) | 616 | Minecraft 的 Astra 规划器和 JEV 控制器，支持原生录制、测试路线和运行验证。 | [SAFE](https://agentskillshub.top/skill/rmalde/minecraft-agent/) |
 | [droidrun/mobile-jev](https://github.com/droidrun/mobile-jev) | 480 | Mobile Jev：Mobilerun 的独立移动 agent，由 TypeSafe's Jev 和 Mobilerun API 驱动。 | [SAFE](https://agentskillshub.top/skill/droidrun/mobile-jev/) |
-| [fhshaik/typesafe-mario](https://github.com/fhshaik/typesafe-mario) | 466 | 基于结构化模拟器状态游玩 Super Mario Bros. 的 TypeSafe/Jev agent | [SAFE](https://agentskillshub.top/skill/fhshaik/typesafe-mario/) |
+| [fhshaik/typesafe-mario](https://github.com/fhshaik/typesafe-mario) | 467 | 基于结构化模拟器状态游玩 Super Mario Bros. 的 TypeSafe/Jev agent | [SAFE](https://agentskillshub.top/skill/fhshaik/typesafe-mario/) |
 | [moritzkremb/jev-voice-browser](https://github.com/moritzkremb/jev-voice-browser) | 436 | 用语音控制真实浏览器。Jev（TypeSafe System One）约每个词300毫秒决定意图和目标；Playwright执行操作，常在你说完前完成。 | [SAFE](https://agentskillshub.top/skill/moritzkremb/jev-voice-browser/) |
 | [jkudish/jev-browser](https://github.com/jkudish/jev-browser) | 378 | 使用 Typesafe 的 Jev 模型进行浏览器操作 | [SAFE](https://agentskillshub.top/skill/jkudish/jev-browser/) |
 | [FBddcz/embodied-jev](https://github.com/FBddcz/embodied-jev) | 343 | EmbodiedJev：基于 MiniCPM5-2B、Jev 及兼容模型 API 的 MuJoCo 机器人决策工作台 | [SAFE](https://agentskillshub.top/skill/FBddcz/embodied-jev/) |
 | [OmniJev/OneJev](https://github.com/OmniJev/OneJev) | 308 | 多模态 System One 决策模型，一次前向传播回答关于屏幕、照片、视频和文本的问题。 | [SAFE](https://agentskillshub.top/skill/OmniJev/OneJev/) |
 | [standardagents/jevpilot](https://github.com/standardagents/jevpilot) | 241 | 可玩的 Three.js 驾驶模拟器，搭载 Jev 驱动的自动驾驶ાજપ | [SAFE](https://agentskillshub.top/skill/standardagents/jevpilot/) |
 | [agent-labs-dev/fastbrowse](https://github.com/agent-labs-dev/fastbrowse) | 236 | 快速浏览器 agent：Jev 根据页面内容选择操作，LLM 阅读并规划，答案中的每项结论都引用页面原文。 | [SAFE](https://agentskillshub.top/skill/agent-labs-dev/fastbrowse/) |
-| [socai-io/jev-social](https://github.com/socai-io/jev-social) | 228 | 开源、本地优先的 Instagram、TikTok 和 LinkedIn 社交媒体研究 agent。Jev 编排只读步骤；socai CLI 捕获带引用的浏览… | [SAFE](https://agentskillshub.top/skill/socai-io/jev-social/) |
+| [socai-io/jev-social](https://github.com/socai-io/jev-social) | 230 | 开源、本地优先的 Instagram、TikTok 和 LinkedIn 社交媒体研究 agent。Jev 编排只读步骤；socai CLI 捕获带引用的浏览… | [SAFE](https://agentskillshub.top/skill/socai-io/jev-social/) |
 | [kevinbadi/jev-voice](https://github.com/kevinbadi/jev-voice) | 141 | 与 Mac 对话。本地 whisper.cpp + 每条命令一次 Jev（TypeSafe）调用 + macOS 自动化。 | [SAFE](https://agentskillshub.top/skill/kevinbadi/jev-voice/) |
 | [Ying-Kai-Liao/jev-browser](https://github.com/Ying-Kai-Liao/jev-browser) | 139 | LLM 负责规划、Jev（Typesafe System One）负责决策的浏览器自动化。提供库、CLI 和 MCP server。 | [SAFE](https://agentskillshub.top/skill/Ying-Kai-Liao/jev-browser/) |
 | [christianmat/jev-pokemon](https://github.com/christianmat/jev-pokemon) | 139 | Jev 是一个 AI 决策模型，游玩 Pokémon Red，用时 37 小时 40 分通关。 | [SAFE](https://agentskillshub.top/skill/christianmat/jev-pokemon/) |
@@ -313,19 +313,19 @@
 <table><tr>
 <td align="center" valign="top"><a href="https://github.com/AgriciDaniel/jev-seo"><img src="assets/previews/AgriciDaniel__jev-seo.jpg" width="260" alt="AgriciDaniel/jev-seo"></a><br><sub><a href="https://github.com/AgriciDaniel/jev-seo">AgriciDaniel/jev-seo</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/devagrawal09/jev-review"><img src="assets/previews/devagrawal09__jev-review.jpg" width="260" alt="devagrawal09/jev-review"></a><br><sub><a href="https://github.com/devagrawal09/jev-review">devagrawal09/jev-review</a></sub></td>
-<td align="center" valign="top"><a href="https://github.com/egma-ai/jev-code-reviewer"><img src="assets/previews/egma-ai__jev-code-reviewer.jpg" width="260" alt="egma-ai/jev-code-reviewer"></a><br><sub><a href="https://github.com/egma-ai/jev-code-reviewer">egma-ai/jev-code-reviewer</a></sub></td>
+<td align="center" valign="top"><a href="https://github.com/flaviomartil/herdr-jev"><img src="assets/previews/flaviomartil__herdr-jev.jpg" width="260" alt="flaviomartil/herdr-jev"></a><br><sub><a href="https://github.com/flaviomartil/herdr-jev">flaviomartil/herdr-jev</a></sub></td>
 </tr></table>
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [tamaratran/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) | 8.0k | Claude Code 插件：用 Jev 决策替代压缩摘要，一次请求评分所有工具调用和结果，过时内容丢弃或截断，其余原样保留。 | [SAFE](https://agentskillshub.top/skill/tamaratran/fast-jev-compaction/) |
 | [dzhng/jevgrep](https://github.com/dzhng/jevgrep) | 3.3k | 通过询问代码功能查找代码，使用 Jev 为 coding agents 发现相关文件和源码上下文的 CLI。 | [SAFE](https://agentskillshub.top/skill/dzhng/jevgrep/) |
-| [reticlehq/reticle](https://github.com/reticlehq/reticle) | 1.3k | AI agent 能生成代码，却仍难理解所构建的内容。Reticle 为网页和桌面应用提供 Jev 风格的机器原生运行时感知。 | [SAFE](https://agentskillshub.top/skill/reticlehq/reticle/) |
+| [reticlehq/reticle](https://github.com/reticlehq/reticle) | 1.4k | AI agent 能生成代码，却仍难理解所构建的内容。Reticle 为网页和桌面应用提供 Jev 风格的机器原生运行时感知。 | [SAFE](https://agentskillshub.top/skill/reticlehq/reticle/) |
 | [wy-coliney/jev-browser-use](https://github.com/wy-coliney/jev-browser-use) | 1.2k | 5–10x faster browser operations: Jev clicks, Codex thinks and verifies. Built at EZCollegeApp. | [SAFE](https://agentskillshub.top/skill/wy-coliney/jev-browser-use/) |
 | [momozi1996/momo-code](https://github.com/momozi1996/momo-code) | 1.1k | MOMO CODE — RSI JEVPi：与你共同进化的 AI 编程 agent | [SAFE](https://agentskillshub.top/skill/momozi1996/momo-code/) |
 | [AgriciDaniel/jev-seo](https://github.com/AgriciDaniel/jev-seo) | 1.1k | 实时 SEO 审核任意网站，仅需一个首页 URL，由 Jev 评判。支持 PDF、XLSX 和 Markdown 报告。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/jev-seo/) |
-| [thruwire/foreman](https://github.com/thruwire/foreman) | 849 | 由 TypeSafe 的 Jev 模型驱动的 agent 监督器和软件工厂领班 | [SAFE](https://agentskillshub.top/skill/thruwire/foreman/) |
-| [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) | 710 | 基于 TypeSafe Jev 构建的分阶段代码审查工作流和本地仪表板。 | [SAFE](https://agentskillshub.top/skill/devagrawal09/jev-review/) |
+| [thruwire/foreman](https://github.com/thruwire/foreman) | 850 | 由 TypeSafe 的 Jev 模型驱动的 agent 监督器和软件工厂领班 | [SAFE](https://agentskillshub.top/skill/thruwire/foreman/) |
+| [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) | 711 | 基于 TypeSafe Jev 构建的分阶段代码审查工作流和本地仪表板。 | [SAFE](https://agentskillshub.top/skill/devagrawal09/jev-review/) |
 | [gargpratyush/jev-router](https://github.com/gargpratyush/jev-router) | 677 | 在 Claude Code 中用 jev-router 为任务选择最便宜的模型 | [SAFE](https://agentskillshub.top/skill/gargpratyush/jev-router/) |
 | [BillionsBobby/JevRouter](https://github.com/BillionsBobby/JevRouter) | 475 | 轻量级 Jev 驱动路由器，用于模型、工具和子代理 | [SAFE](https://agentskillshub.top/skill/BillionsBobby/JevRouter/) |
 | [notque/vexjoy-agent](https://github.com/notque/vexjoy-agent) | 452 | VexJoy AI Agent 与 Jev Intelligent Routing：/do 将自然语言请求路由给合适的专业 agent，并通过评审、测试和学习… | [SAFE](https://agentskillshub.top/skill/notque/vexjoy-agent/) |
@@ -338,10 +338,11 @@
 | [Devin-AXIS/jev-dsh-decision](https://github.com/Devin-AXIS/jev-dsh-decision) | 277 | Jev DSH 决策引擎：面向 Agent Harness 的结构化决策插件，支持 DeepSeek Harness、OpenCode、Codex Harne… | [SAFE](https://agentskillshub.top/skill/Devin-AXIS/jev-dsh-decision/) |
 | [0xNatoshi/jev-codex-router](https://github.com/0xNatoshi/jev-codex-router) | 275 | Jev（TypeSafe System One）为 Codex 每轮选择模型、思考深度和速度模式。 | [SAFE](https://agentskillshub.top/skill/0xNatoshi/jev-codex-router/) |
 | [NiazMorshed2007/jev-review](https://github.com/NiazMorshed2007/jev-review) | 260 | 基于 Jev 的本地优先 MCP 插件，用于 AI 编程 agent 持续审查软件质量。 | [SAFE](https://agentskillshub.top/skill/NiazMorshed2007/jev-review/) |
-| [luobosibing2/dsh-jev-plugin](https://github.com/luobosibing2/dsh-jev-plugin) | 216 | 原生 DeepSeek Harness (DSH) 插件，将 TypeSafe Jev 集成为 System One 决策层，用于 agent 选择、监督、纠… | [SAFE](https://agentskillshub.top/skill/luobosibing2/dsh-jev-plugin/) |
-| [dealerdefi/Jevmind](https://github.com/dealerdefi/Jevmind) | 175 | Jevmind：集中管理 agent 决策，附置信度，经代码门控、记录、评估和学习。支持离线毫秒级运行，可切换 Jev。MCP server。 | [SAFE](https://agentskillshub.top/skill/dealerdefi/Jevmind/) |
+| [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) | 224 | 适用于 Herdr 和 AI-Harness 的 Jev 驱动多模型分诊与 Triad 编排插件 | [SAFE](https://agentskillshub.top/skill/flaviomartil/herdr-jev/) |
+| [luobosibing2/dsh-jev-plugin](https://github.com/luobosibing2/dsh-jev-plugin) | 217 | 原生 DeepSeek Harness (DSH) 插件，将 TypeSafe Jev 集成为 System One 决策层，用于 agent 选择、监督、纠… | [SAFE](https://agentskillshub.top/skill/luobosibing2/dsh-jev-plugin/) |
+| [dealerdefi/Jevmind](https://github.com/dealerdefi/Jevmind) | 174 | Jevmind：集中管理 agent 决策，附置信度，经代码门控、记录、评估和学习。支持离线毫秒级运行，可切换 Jev。MCP server。 | [SAFE](https://agentskillshub.top/skill/dealerdefi/Jevmind/) |
+| [dbreunig/building-with-jev-skill](https://github.com/dbreunig/building-with-jev-skill) | 171 | 用于编写和改进调用 Jev（TypeSafe 的 System One 模型）的程序的 skill | [SAFE](https://agentskillshub.top/skill/dbreunig/building-with-jev-skill/) |
 | [tamaratran/jev-pruner](https://github.com/tamaratran/jev-pruner) | 171 | Claude Code 插件：用 TypeSafe Jev 截短模型查看前的 Bash 输出 | [SAFE](https://agentskillshub.top/skill/tamaratran/jev-pruner/) |
-| [dbreunig/building-with-jev-skill](https://github.com/dbreunig/building-with-jev-skill) | 170 | 用于编写和改进调用 Jev（TypeSafe 的 System One 模型）的程序的 skill | [SAFE](https://agentskillshub.top/skill/dbreunig/building-with-jev-skill/) |
 | [y0usaf/pi-jev](https://github.com/y0usaf/pi-jev) | 170 | TypeSafe Jev 作为 Pi coding agent 的决策层：可度量的工具调用门，以及用于类型化、校准回答的 jev_ask | [SAFE](https://agentskillshub.top/skill/y0usaf/pi-jev/) |
 | [Avinash-jetwani/jevmem](https://github.com/Avinash-jetwani/jevmem) | 168 | Claude Code 的自动项目记忆：将决策、规则和无效方案保存到仓库的 JEVMEM.md，并在下次会话恢复。可在 Claude 插件目录和 MCP Re… | [SAFE](https://agentskillshub.top/skill/Avinash-jetwani/jevmem/) |
 | [dorkitude/webctl](https://github.com/dorkitude/webctl) | 168 | 由 Jev 支持的 agent 智能网页搜索 CLI，节省 token。 | [SAFE](https://agentskillshub.top/skill/dorkitude/webctl/) |
@@ -485,7 +486,7 @@
 | [jerryjliu/docjev](https://github.com/jerryjliu/docjev) | 567 | 使用 Jev 的文档分类与拆分工具 | [SAFE](https://agentskillshub.top/skill/jerryjliu/docjev/) |
 | [kyotofin/tax-doc-classifier](https://github.com/kyotofin/tax-doc-classifier) | 521 | 基于 Jev decisions 的税务文件页面分类器，覆盖 261 种 IRS 表格，每页约 $0.001。 | [SAFE](https://agentskillshub.top/skill/kyotofin/tax-doc-classifier/) |
 | [imikerussell/beebots](https://github.com/imikerussell/beebots) | 342 | OKX 上的三只 AI 交易蜜蜂，所有决策由 Jev 作出。默认模拟交易。不构成投资建议。 | [SAFE](https://agentskillshub.top/skill/imikerussell/beebots/) |
-| [brainstormity/Jev-X-Sentiment-Analysis](https://github.com/brainstormity/Jev-X-Sentiment-Analysis) | 240 | Jev X Sentiment Analysis：基于System One（Jev），依据市场数据、永续资金费率和社交情绪生成买入、卖出、持有或止盈建议，不自… | [SAFE](https://agentskillshub.top/skill/brainstormity/Jev-X-Sentiment-Analysis/) |
+| [brainstormity/Jev-X-Sentiment-Analysis](https://github.com/brainstormity/Jev-X-Sentiment-Analysis) | 241 | Jev X Sentiment Analysis：基于System One（Jev），依据市场数据、永续资金费率和社交情绪生成买入、卖出、持有或止盈建议，不自… | [SAFE](https://agentskillshub.top/skill/brainstormity/Jev-X-Sentiment-Analysis/) |
 | [aowang-ai/jev-trade](https://github.com/aowang-ai/jev-trade) | 229 | Hyperliquid 上的实时 Jev 交易者 | [SAFE](https://agentskillshub.top/skill/aowang-ai/jev-trade/) |
 | [arimanyus/warrenduffer](https://github.com/arimanyus/warrenduffer) | 106 | 印度股票日内交易机器人：Jev每15秒排名Nifty 50，计算仓位并设止损；经Zerodha Kite或Kotak Neo下单，支持回放、kill swit… | [SAFE](https://agentskillshub.top/skill/arimanyus/warrenduffer/) |
 | [sharziki/semdecide](https://github.com/sharziki/semdecide) | 87 | 由 TypeSafe AI Jev 驱动的 Unix 管道和 CI 类型化语义决策。 | [SAFE](https://agentskillshub.top/skill/sharziki/semdecide/) |
@@ -508,10 +509,10 @@
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [anishfn/shapeshift](https://github.com/anishfn/shapeshift) | 1.1k | 一个会随输入变成所需界面的输入框。由 TypeSafe Jev 驱动，支持离线使用。 | [SAFE](https://agentskillshub.top/skill/anishfn/shapeshift/) |
-| [jev-chat/jev-chat-windows](https://github.com/jev-chat/jev-chat-windows) | 911 | JevChat-Windows：聊天窗口回复辅助。截图+本地离线OCR识别消息，Jev判断意图，生成3条候选并一键填入，发送需手动。 | [SAFE](https://agentskillshub.top/skill/jev-chat/jev-chat-windows/) |
-| [shengjidaguai-china/goutoujunshi-chat](https://github.com/shengjidaguai-china/goutoujunshi-chat) | 734 | 狗头军师 Chat：Mac 微信读屏、关系分析和回复草稿悬浮窗 | [SAFE](https://agentskillshub.top/skill/shengjidaguai-china/goutoujunshi-chat/) |
+| [jev-chat/jev-chat-windows](https://github.com/jev-chat/jev-chat-windows) | 912 | JevChat-Windows：聊天窗口回复辅助。截图+本地离线OCR识别消息，Jev判断意图，生成3条候选并一键填入，发送需手动。 | [SAFE](https://agentskillshub.top/skill/jev-chat/jev-chat-windows/) |
+| [shengjidaguai-china/goutoujunshi-chat](https://github.com/shengjidaguai-china/goutoujunshi-chat) | 739 | 狗头军师 Chat：Mac 微信读屏、关系分析和回复草稿悬浮窗 | [SAFE](https://agentskillshub.top/skill/shengjidaguai-china/goutoujunshi-chat/) |
 | [FerryCorleone/crush-monitor](https://github.com/FerryCorleone/crush-monitor) | 340 | Crush：用 Jev 分析微信聊天的情绪、意图和回复表现，本机部署，使用自己的 API Key。 | [SAFE](https://agentskillshub.top/skill/FerryCorleone/crush-monitor/) |
-| [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) | 271 | RikkaHub Android AI 聊天端，支持 SillyTavern 卡、缓存、Jev 决策、多维记忆、QQbot、AI 群聊、插件和原生移动端 | [SAFE](https://agentskillshub.top/skill/MiaoWuNYA/rikkahub-sillytavern-android/) |
+| [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) | 275 | RikkaHub Android AI 聊天端，支持 SillyTavern 卡、缓存、Jev 决策、多维记忆、QQbot、AI 群聊、插件和原生移动端 | [SAFE](https://agentskillshub.top/skill/MiaoWuNYA/rikkahub-sillytavern-android/) |
 | [Liyucheng1997/332_lab-jev-chat](https://github.com/Liyucheng1997/332_lab-jev-chat) | 177 | Jev Chat Assistant for Windows：微信电脑版意图判断与 DeepSeek 回复建议 | [SAFE](https://agentskillshub.top/skill/Liyucheng1997/332_lab-jev-chat/) |
 | [henryklunaris/hey-jev](https://github.com/henryklunaris/hey-jev) | 127 | Hey Jev：Mac 语音助手。说“Hey Jev”或按住右 Option，它会执行并回复。使用 Jev、Fish Audio S2.1 Pro 和本地 W… | [SAFE](https://agentskillshub.top/skill/henryklunaris/hey-jev/) |
 | [w3cj/jev-chat](https://github.com/w3cj/jev-chat) | 126 | 用 Jev 构建的工具调用聊天机器人，无需 LLM。 | [SAFE](https://agentskillshub.top/skill/w3cj/jev-chat/) |
@@ -540,4 +541,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-05。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-06。

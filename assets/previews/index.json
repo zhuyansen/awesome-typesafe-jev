@@ -199,6 +199,16 @@
   "file": "egma-ai__jev-code-reviewer.jpg",
   "still": "egma-ai__jev-code-reviewer.jpg"
  },
+ "flaviomartil/herdr-jev": {
+  "repo": "flaviomartil/herdr-jev",
+  "url": "https://raw.githubusercontent.com/flaviomartil/herdr-jev/HEAD/docs/screenshots/cli-and-statusline.png",
+  "alt": "Real herdr-jev --help (8 everyday commands), fast-path route-turn JSON (~250ms w",
+  "score": 1.95,
+  "type": "image/png",
+  "bytes": 492979,
+  "file": "flaviomartil__herdr-jev.jpg",
+  "still": "flaviomartil__herdr-jev.jpg"
+ },
  "jmagly/aiwg": {
   "repo": "jmagly/aiwg",
   "url": "https://raw.githubusercontent.com/jmagly/aiwg/HEAD/docs/.public/aiwg-readme-hero-v2.png",
