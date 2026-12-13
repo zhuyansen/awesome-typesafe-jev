@@ -31,6 +31,7 @@ authors and stay under the license of the project they come from. To have one re
 | `Seheta__netizen.jpg` | [Seheta/netizen](https://github.com/Seheta/netizen) | MIT | [source](https://raw.githubusercontent.com/Seheta/netizen/HEAD/docs/header.webp) |
 | `shashikantdev3__decision-models-lab.jpg` | [shashikantdev3/decision-models-lab](https://github.com/shashikantdev3/decision-models-lab) | MIT | [source](https://raw.githubusercontent.com/shashikantdev3/decision-models-lab/HEAD/docs/screenshots/desk-1440-light.png) |
 | `Sheltercosmo__jev4pg.gif` | [Sheltercosmo/jev4pg](https://github.com/Sheltercosmo/jev4pg) | Apache-2.0 | [source](https://raw.githubusercontent.com/Sheltercosmo/jev4pg/HEAD/docs/assets/product-tour.gif?v=b87ec970) |
+| `slavabars__decision-cascade.gif` | [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade) | Apache-2.0 | [source](https://raw.githubusercontent.com/slavabars/decision-cascade/main/examples/games/chess/demo.gif) |
 | `taeold__djev-run.gif` | [taeold/djev-run](https://github.com/taeold/djev-run) | Apache-2.0 | [source](https://github.com/user-attachments/assets/2e9a5321-f8a9-4734-b6f2-4d6f47193390) |
 | `Todmy__jevqa.gif` | [Todmy/jevqa](https://github.com/Todmy/jevqa) | MIT | [source](https://raw.githubusercontent.com/Todmy/jevqa/HEAD/docs/demo.gif) |
 | `Valen-Team__Valen.gif` | [Valen-Team/Valen](https://github.com/Valen-Team/Valen) | Apache-2.0 | [source](https://raw.githubusercontent.com/Valen-Team/Valen/HEAD/assets/demos/games/valen-sokoban-preview.gif) |

@@ -269,6 +269,16 @@
   "file": "shashikantdev3__decision-models-lab.jpg",
   "still": "shashikantdev3__decision-models-lab.jpg"
  },
+ "slavabars/decision-cascade": {
+  "repo": "slavabars/decision-cascade",
+  "url": "https://raw.githubusercontent.com/slavabars/decision-cascade/main/examples/games/chess/demo.gif",
+  "alt": "Chess: the head decides when to think deeper",
+  "score": 4.35,
+  "type": "image/gif",
+  "bytes": 283547,
+  "file": "slavabars__decision-cascade.gif",
+  "still": "slavabars__decision-cascade.jpg"
+ },
  "taeold/djev-run": {
   "repo": "taeold/djev-run",
   "url": "https://github.com/user-attachments/assets/2e9a5321-f8a9-4734-b6f2-4d6f47193390",
