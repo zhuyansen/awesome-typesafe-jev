@@ -21,6 +21,8 @@ authors and stay under the license of the project they come from. To have one re
 | `egma-ai__jev-code-reviewer.jpg` | [egma-ai/jev-code-reviewer](https://github.com/egma-ai/jev-code-reviewer) | MIT | [source](https://raw.githubusercontent.com/egma-ai/jev-code-reviewer/HEAD/docs/preview.png) |
 | `Enntity__sparkscore.gif` | [Enntity/sparkscore](https://github.com/Enntity/sparkscore) | Apache-2.0 | [source](https://raw.githubusercontent.com/Enntity/sparkscore/HEAD/docs/assets/demo-inbox.gif) |
 | `flaviomartil__herdr-jev.jpg` | [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) | MIT | [source](https://raw.githubusercontent.com/flaviomartil/herdr-jev/HEAD/docs/screenshots/cli-and-statusline.png) |
+| `gabazureus__jevextract.jpg` | [gabazureus/jevextract](https://github.com/gabazureus/jevextract) | MIT | [source](https://raw.githubusercontent.com/gabazureus/jevextract/HEAD/docs/assets/visualization.png) |
+| `idiap__optio-audio-jev.jpg` | [idiap/optio-audio-jev](https://github.com/idiap/optio-audio-jev) | Apache-2.0 | [source](https://raw.githubusercontent.com/idiap/optio-audio-jev/HEAD/assets/demo/demo-decisions.png) |
 | `jmagly__aiwg.jpg` | [jmagly/aiwg](https://github.com/jmagly/aiwg) | MIT | [source](https://raw.githubusercontent.com/jmagly/aiwg/HEAD/docs/.public/aiwg-readme-hero-v2.png) |
 | `logicore-code__TraceCell.jpg` | [logicore-code/TraceCell](https://github.com/logicore-code/TraceCell) | Apache-2.0 | [source](https://raw.githubusercontent.com/logicore-code/TraceCell/HEAD/docs/images/workbench.png) |
 | `mmornati__system-one-router.jpg` | [mmornati/system-one-router](https://github.com/mmornati/system-one-router) | Apache-2.0 | [source](https://raw.githubusercontent.com/mmornati/system-one-router/HEAD/docs/dashboard.png) |

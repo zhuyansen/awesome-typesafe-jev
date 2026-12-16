@@ -209,6 +209,26 @@
   "file": "flaviomartil__herdr-jev.jpg",
   "still": "flaviomartil__herdr-jev.jpg"
  },
+ "gabazureus/jevextract": {
+  "repo": "gabazureus/jevextract",
+  "url": "https://raw.githubusercontent.com/gabazureus/jevextract/HEAD/docs/assets/visualization.png",
+  "alt": "jevextract output: a Portuguese service contract with every party, amount, date,",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 482080,
+  "file": "gabazureus__jevextract.jpg",
+  "still": "gabazureus__jevextract.jpg"
+ },
+ "idiap/optio-audio-jev": {
+  "repo": "idiap/optio-audio-jev",
+  "url": "https://raw.githubusercontent.com/idiap/optio-audio-jev/HEAD/assets/demo/demo-decisions.png",
+  "alt": "The demo page: a street recording, three questions, and the probability of every",
+  "score": 1.55,
+  "type": "image/png",
+  "bytes": 155700,
+  "file": "idiap__optio-audio-jev.jpg",
+  "still": "idiap__optio-audio-jev.jpg"
+ },
  "jmagly/aiwg": {
   "repo": "jmagly/aiwg",
   "url": "https://raw.githubusercontent.com/jmagly/aiwg/HEAD/docs/.public/aiwg-readme-hero-v2.png",
