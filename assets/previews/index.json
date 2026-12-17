@@ -39,6 +39,16 @@
   "file": "Arindam200__fr.gif",
   "still": "Arindam200__fr.jpg"
  },
+ "Eliot5566/paper-radar": {
+  "repo": "Eliot5566/paper-radar",
+  "url": "https://raw.githubusercontent.com/Eliot5566/paper-radar/HEAD/docs/demo.png",
+  "alt": "Paper Radar daily page: 50 papers read, 12 shortlisted, 4 must-read",
+  "score": 1.8,
+  "type": "image/png",
+  "bytes": 306378,
+  "file": "Eliot5566__paper-radar.jpg",
+  "still": "Eliot5566__paper-radar.jpg"
+ },
  "Enntity/sparkscore": {
   "repo": "Enntity/sparkscore",
   "url": "https://raw.githubusercontent.com/Enntity/sparkscore/HEAD/docs/assets/demo-inbox.gif",

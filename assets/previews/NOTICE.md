@@ -19,6 +19,7 @@ authors and stay under the license of the project they come from. To have one re
 | `dongxinsuperman__jev-phone.gif` | [dongxinsuperman/jev-phone](https://github.com/dongxinsuperman/jev-phone) | MIT | [source](https://raw.githubusercontent.com/dongxinsuperman/jev-phone/HEAD/docs/media/demo-default-difficulty-fast.gif) |
 | `dtunai__cu-Jev.gif` | [dtunai/cu-Jev](https://github.com/dtunai/cu-Jev) | Apache-2.0 | [source](https://raw.githubusercontent.com/dtunai/cu-Jev/HEAD/assets/starfighter.gif) |
 | `egma-ai__jev-code-reviewer.jpg` | [egma-ai/jev-code-reviewer](https://github.com/egma-ai/jev-code-reviewer) | MIT | [source](https://raw.githubusercontent.com/egma-ai/jev-code-reviewer/HEAD/docs/preview.png) |
+| `Eliot5566__paper-radar.jpg` | [Eliot5566/paper-radar](https://github.com/Eliot5566/paper-radar) | MIT | [source](https://raw.githubusercontent.com/Eliot5566/paper-radar/HEAD/docs/demo.png) |
 | `Enntity__sparkscore.gif` | [Enntity/sparkscore](https://github.com/Enntity/sparkscore) | Apache-2.0 | [source](https://raw.githubusercontent.com/Enntity/sparkscore/HEAD/docs/assets/demo-inbox.gif) |
 | `flaviomartil__herdr-jev.jpg` | [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) | MIT | [source](https://raw.githubusercontent.com/flaviomartil/herdr-jev/HEAD/docs/screenshots/cli-and-statusline.png) |
 | `gabazureus__jevextract.jpg` | [gabazureus/jevextract](https://github.com/gabazureus/jevextract) | MIT | [source](https://raw.githubusercontent.com/gabazureus/jevextract/HEAD/docs/assets/visualization.png) |
