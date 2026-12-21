@@ -421,6 +421,7 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [glud123/jev-assist](https://github.com/glud123/jev-assist) | 5 | Don't burn your model's context on a search flood — pipe it in and read above the cut line: one calibrated number per candidate, ~30 rows whether the… | [SAFE](https://agentskillshub.top/skill/glud123/jev-assist/) |
 | [tupe12334/holstered](https://github.com/tupe12334/holstered) | 5 | Hands your coding agent the right skill for each prompt: BM25 recall + Jev, one hook binary for Claude Code, Codex, Gemini CLI, Hermes, Cline | [SAFE](https://agentskillshub.top/skill/tupe12334/holstered/) |
 | [ShuhanSun/jev-oas-sentinel](https://github.com/ShuhanSun/jev-oas-sentinel) | 4 | Catch breaking API behavior hidden in OpenAPI prose with deterministic checks and TypeSafe JEV System One semantic review. | [SAFE](https://agentskillshub.top/skill/ShuhanSun/jev-oas-sentinel/) |
+| [ReMynd MCP](https://github.com/move37-com/remynd-mcp) | - | MCP server giving Claude Code, Codex, or any MCP agent local photographic memory stored on your computer by default. | - |
 
 <a id="type-sdk"></a>
 ## 🔌 Jev SDKs, MCP & APIs
