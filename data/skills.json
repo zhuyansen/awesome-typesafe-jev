@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "source": "https://agentskillshub.top/best/typesafe-jev/",
  "kinds": [
   {
@@ -49,7 +49,7 @@
   {
    "repo_full_name": "nokia-applied-research/AnyJev",
    "path": null,
-   "stars": 1745,
+   "stars": 1748,
    "description": "Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating, welcome any issue and PR request)",
    "kind": "general",
    "security_grade": "safe",
@@ -79,7 +79,7 @@
   {
    "repo_full_name": "anteloc/ldraw-nova",
    "path": null,
-   "stars": 622,
+   "stars": 624,
    "description": "Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev",
    "kind": "general",
    "security_grade": "safe",
@@ -99,7 +99,7 @@
   {
    "repo_full_name": "superagents-lab/jev-search",
    "path": null,
-   "stars": 569,
+   "stars": 571,
    "description": "Search the web with TypeSafe's Jev: source selection, query understanding and relevance ranking. Built with Search1API.",
    "kind": "general",
    "security_grade": "safe",
@@ -109,7 +109,7 @@
   {
    "repo_full_name": "TianyuCodings/JevHarness",
    "path": null,
-   "stars": 536,
+   "stars": 537,
    "description": "LLM-authored task-specific Jev harnesses with optional full-trajectory reward reflection and GEPA evolution.",
    "kind": "general",
    "security_grade": "safe",
@@ -119,7 +119,7 @@
   {
    "repo_full_name": "dabit3/jev-experiments",
    "path": null,
-   "stars": 416,
+   "stars": 417,
    "description": null,
    "kind": "general",
    "security_grade": "safe",
@@ -129,7 +129,7 @@
   {
    "repo_full_name": "kitze/unclutter",
    "path": null,
-   "stars": 399,
+   "stars": 398,
    "description": "WXT browser extension: Jev-powered page clutter removal with reusable template rules.",
    "kind": "general",
    "security_grade": "safe",
@@ -159,7 +159,7 @@
   {
    "repo_full_name": "libingzheren/Jev-Mem",
    "path": null,
-   "stars": 303,
+   "stars": 301,
    "description": "Jev-Mem: System-One Controlled Agentic Memory",
    "kind": "general",
    "security_grade": "safe",
@@ -179,7 +179,7 @@
   {
    "repo_full_name": "disler/ten-levels-of-jev",
    "path": null,
-   "stars": 280,
+   "stars": 281,
    "description": "Ten levels of Jev, from one smart if statement to a coding agent that reaches for Jev on its own",
    "kind": "general",
    "security_grade": "safe",
@@ -229,7 +229,7 @@
   {
    "repo_full_name": "jexp/neo4jev",
    "path": null,
-   "stars": 195,
+   "stars": 196,
    "description": "Typesafe.ai System One Model Jev navigating a Neo4j graph by using a classifier over neighbouring relationships",
    "kind": "general",
    "security_grade": "safe",
@@ -289,7 +289,7 @@
   {
    "repo_full_name": "cobusgreyling/Jev",
    "path": null,
-   "stars": 145,
+   "stars": 144,
    "description": "Unofficial TypeSafe Jev showcase — System One decisions, not chat.",
    "kind": "general",
    "security_grade": "safe",
@@ -337,16 +337,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "trungdq88/youtube-sponsor-detection",
-   "path": null,
-   "stars": 119,
-   "description": "Detect youtube sponsor segment with live audio and transcript powered by Jev",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": null
-  },
-  {
    "repo_full_name": "deepanwadhwa/OpenDecision",
    "path": null,
    "stars": 118,
@@ -355,6 +345,16 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "trungdq88/youtube-sponsor-detection",
+   "path": null,
+   "stars": 118,
+   "description": "Detect youtube sponsor segment with live audio and transcript powered by Jev",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": null
   },
   {
    "repo_full_name": "vinilana/jev-eval-agent",
@@ -549,7 +549,7 @@
   {
    "repo_full_name": "yijunyu/jev-rs",
    "path": null,
-   "stars": 27,
+   "stars": 28,
    "description": "System One judgments (noul/choice/score) from any LLM in one prefill — a Rust, Jev-compatible /v1/systemone engine",
    "kind": "general",
    "security_grade": "safe",
@@ -667,6 +667,16 @@
    "license": null
   },
   {
+   "repo_full_name": "scale-venture-partners/riff",
+   "path": null,
+   "stars": 11,
+   "description": "A small, fast prose linter: ruff-style rule codes for writing, backed by TypeSafe's Jev model",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "Jalil-g/Immune-Harness",
    "path": null,
    "stars": 10,
@@ -675,16 +685,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": null
-  },
-  {
-   "repo_full_name": "scale-venture-partners/riff",
-   "path": null,
-   "stars": 10,
-   "description": "A small, fast prose linter: ruff-style rule codes for writing, backed by TypeSafe's Jev model",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "lookski/openjev",
@@ -789,7 +789,7 @@
   {
    "repo_full_name": "jaredpalmer/kev",
    "path": null,
-   "stars": 10945,
+   "stars": 10951,
    "description": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
    "kind": "replica",
    "security_grade": "safe",
@@ -799,7 +799,7 @@
   {
    "repo_full_name": "TheoLeeCJ/SemIf-OpenJev",
    "path": null,
-   "stars": 5047,
+   "stars": 5049,
    "description": "Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe.",
    "kind": "replica",
    "security_grade": "safe",
@@ -809,7 +809,7 @@
   {
    "repo_full_name": "TianyuCodings/NanoJev",
    "path": null,
-   "stars": 2626,
+   "stars": 2627,
    "description": "A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline.",
    "kind": "replica",
    "security_grade": "safe",
@@ -819,7 +819,7 @@
   {
    "repo_full_name": "ollaya-dev/ollaya",
    "path": null,
-   "stars": 1536,
+   "stars": 1540,
    "description": "Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone. The TypeSafe SDK works unchanged: set its base URL and pick an open model. CLI, desktop app, Docker, MCP server, public bench.",
    "kind": "replica",
    "security_grade": "safe",
@@ -839,7 +839,7 @@
   {
    "repo_full_name": "receptron/laya",
    "path": null,
-   "stars": 1141,
+   "stars": 1143,
    "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
    "kind": "replica",
    "security_grade": "safe",
@@ -857,20 +857,20 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "mode-io/vllm-jev",
+   "repo_full_name": "Valen-Team/Valen",
    "path": null,
-   "stars": 961,
-   "description": "Native vLLM serving for Jev decision models",
+   "stars": 962,
+   "description": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, GGUF, vLLM and SGLang; fine-tuning code included.",
    "kind": "replica",
    "security_grade": "safe",
    "language": "Python",
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "Valen-Team/Valen",
+   "repo_full_name": "mode-io/vllm-jev",
    "path": null,
-   "stars": 960,
-   "description": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, GGUF, vLLM and SGLang; fine-tuning code included.",
+   "stars": 961,
+   "description": "Native vLLM serving for Jev decision models",
    "kind": "replica",
    "security_grade": "safe",
    "language": "Python",
@@ -909,7 +909,7 @@
   {
    "repo_full_name": "OmniJev/Flide",
    "path": null,
-   "stars": 626,
+   "stars": 629,
    "description": "🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang",
    "kind": "replica",
    "security_grade": "safe",
@@ -939,7 +939,7 @@
   {
    "repo_full_name": "PostHog/jeeves",
    "path": null,
-   "stars": 478,
+   "stars": 479,
    "description": "Jeeves – Reasoning improves Jev-like decision models",
    "kind": "replica",
    "security_grade": "safe",
@@ -969,7 +969,7 @@
   {
    "repo_full_name": "ekzhang/openjev-sglang",
    "path": null,
-   "stars": 334,
+   "stars": 333,
    "description": "Jev-compatible API endpoint based on open models (prefill-only)",
    "kind": "replica",
    "security_grade": "safe",
@@ -979,7 +979,7 @@
   {
    "repo_full_name": "jiwidi/jiwo",
    "path": null,
-   "stars": 326,
+   "stars": 329,
    "description": "Small decision models (jev style) for latency critical scenarios",
    "kind": "replica",
    "security_grade": "safe",
@@ -989,7 +989,7 @@
   {
    "repo_full_name": "logan-markewich/jeff",
    "path": null,
-   "stars": 324,
+   "stars": 323,
    "description": "A self-hosted drop-in replacement for TypeSafe's jev, powered by GliFormer.",
    "kind": "replica",
    "security_grade": "safe",
@@ -1069,7 +1069,7 @@
   {
    "repo_full_name": "daseinlabs/open-jev",
    "path": null,
-   "stars": 138,
+   "stars": 137,
    "description": "Open Jev implementation with custom finetuning",
    "kind": "replica",
    "security_grade": "safe",
@@ -1129,7 +1129,7 @@
   {
    "repo_full_name": "tomerglick57/Jevstiller",
    "path": null,
-   "stars": 96,
+   "stars": 95,
    "description": "Distill a repeated Jev classification task into a local model, on the fly — same answers, your hardware.",
    "kind": "replica",
    "security_grade": "safe",
@@ -1219,7 +1219,7 @@
   {
    "repo_full_name": "nico-martin/open-jev",
    "path": null,
-   "stars": 50,
+   "stars": 51,
    "description": "open-jev is a browser-focused TypeScript library for typed decisions: one piece of text (the state) plus any number of typed questions go in, and one forward pass returns a calibrated probability distribution per question. Nothing is generated, so an answer is always one of the options you provided.",
    "kind": "replica",
    "security_grade": "safe",
@@ -1257,20 +1257,20 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "GPT-AGI/OpenJev",
+   "repo_full_name": "amithgc/local-jev",
    "path": null,
-   "stars": 33,
-   "description": "Opensource Jev",
+   "stars": 34,
+   "description": " A local, offline System One server compatible with TypeSafe's Jev API. It answers typed yes/no, category and score questions with small open models.",
    "kind": "replica",
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
   },
   {
-   "repo_full_name": "amithgc/local-jev",
+   "repo_full_name": "GPT-AGI/OpenJev",
    "path": null,
    "stars": 33,
-   "description": " A local, offline System One server compatible with TypeSafe's Jev API. It answers typed yes/no, category and score questions with small open models.",
+   "description": "Opensource Jev",
    "kind": "replica",
    "security_grade": "safe",
    "language": "Python",
@@ -1297,6 +1297,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "shibing624/train-jev",
+   "path": null,
+   "stars": 26,
+   "description": "Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving. 在 Qwen 上训练 JEV 风格的 System 1 决策模型。",
+   "kind": "replica",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "Enntity/sparkscore",
    "path": null,
    "stars": 25,
@@ -1315,16 +1325,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "NOASSERTION"
-  },
-  {
-   "repo_full_name": "shibing624/train-jev",
-   "path": null,
-   "stars": 25,
-   "description": "Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving. 在 Qwen 上训练 JEV 风格的 System 1 决策模型。",
-   "kind": "replica",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "Endgame-Labs/understudy",
@@ -1519,7 +1519,7 @@
   {
    "repo_full_name": "browser-use/jev-ultrafast",
    "path": null,
-   "stars": 25118,
+   "stars": 25115,
    "description": "Fastest and cheapest web agent",
    "kind": "agent",
    "security_grade": "safe",
@@ -1559,7 +1559,7 @@
   {
    "repo_full_name": "droidrun/mobile-jev",
    "path": null,
-   "stars": 492,
+   "stars": 491,
    "description": "Local agent runtime for Mobilerun. Turn plain-language goals into actions on Android and iOS phones: run a fast decision model, a planner/executor, or macro replay with agent handoff. Runs on your machine; use it to run and compare agents on benchmarks.",
    "kind": "agent",
    "security_grade": "safe",
@@ -1579,7 +1579,7 @@
   {
    "repo_full_name": "moritzkremb/jev-voice-browser",
    "path": null,
-   "stars": 438,
+   "stars": 437,
    "description": "Control a real browser by voice. Jev (TypeSafe System One) decides intent + target in ~300 ms per spoken word; Playwright acts — often before you finish the sentence.",
    "kind": "agent",
    "security_grade": "safe",
@@ -1599,7 +1599,7 @@
   {
    "repo_full_name": "FBddcz/embodied-jev",
    "path": null,
-   "stars": 346,
+   "stars": 345,
    "description": "EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs",
    "kind": "agent",
    "security_grade": "safe",
@@ -1609,7 +1609,7 @@
   {
    "repo_full_name": "OmniJev/OneJev",
    "path": null,
-   "stars": 335,
+   "stars": 336,
    "description": "🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass.",
    "kind": "agent",
    "security_grade": "safe",
@@ -1639,7 +1639,7 @@
   {
    "repo_full_name": "agent-labs-dev/fastbrowse",
    "path": null,
-   "stars": 239,
+   "stars": 240,
    "description": "A fast browser agent: Jev picks each action from what is on the page, an LLM reads and plans, and every claim in an answer cites a quote from the page.",
    "kind": "agent",
    "security_grade": "safe",
@@ -1869,7 +1869,7 @@
   {
    "repo_full_name": "tamaratran/fast-jev-compaction",
    "path": null,
-   "stars": 8079,
+   "stars": 8077,
    "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.",
    "kind": "devtool",
    "security_grade": "safe",
@@ -1879,7 +1879,7 @@
   {
    "repo_full_name": "dzhng/jevgrep",
    "path": null,
-   "stars": 3391,
+   "stars": 3392,
    "description": "Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.",
    "kind": "devtool",
    "security_grade": "safe",
@@ -1899,7 +1899,7 @@
   {
    "repo_full_name": "AgriciDaniel/jev-seo",
    "path": null,
-   "stars": 1134,
+   "stars": 1137,
    "description": "Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.",
    "kind": "devtool",
    "security_grade": "safe",
@@ -1929,7 +1929,7 @@
   {
    "repo_full_name": "thruwire/foreman",
    "path": null,
-   "stars": 868,
+   "stars": 867,
    "description": "An agent supervisor and software factory foreman powered by decision models",
    "kind": "devtool",
    "security_grade": "safe",
@@ -1949,7 +1949,7 @@
   {
    "repo_full_name": "gargpratyush/jev-router",
    "path": null,
-   "stars": 690,
+   "stars": 689,
    "description": "Route to the cheapest model in claude code for your task using jev-router",
    "kind": "devtool",
    "security_grade": "safe",
@@ -1989,7 +1989,7 @@
   {
    "repo_full_name": "malevrigns/agent-jev",
    "path": null,
-   "stars": 378,
+   "stars": 377,
    "description": "AgentJev-0.6B - a fast 'System One' decision model for AI Agents: feed it any unstructured state (diffs, traces, logs) and structured questions, get calibrated probability distributions back in one ~50ms forward pass. Zero output-token decoding.",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2039,7 +2039,7 @@
   {
    "repo_full_name": "flaviomartil/herdr-jev",
    "path": null,
-   "stars": 287,
+   "stars": 288,
    "description": "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2069,7 +2069,7 @@
   {
    "repo_full_name": "NiazMorshed2007/jev-review",
    "path": null,
-   "stars": 264,
+   "stars": 263,
    "description": "Local-first MCP plugin for continuous software-quality review by AI coding agents, powered by Jev.",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2087,16 +2087,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "Avinash-jetwani/jevmem",
-   "path": null,
-   "stars": 174,
-   "description": "Shared project memory and guardrails for Claude Code, Cursor and Codex. Saves decisions, rules and failed approaches to JEVMEM.md in your repo, shared through git, and checks the agent's commands and edits against your rules, CLAUDE.md, AGENTS.md and Cursor rules before they run.",
-   "kind": "devtool",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "dealerdefi/Jevmind",
    "path": null,
    "stars": 174,
@@ -2104,6 +2094,16 @@
    "kind": "devtool",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Avinash-jetwani/jevmem",
+   "path": null,
+   "stars": 173,
+   "description": "Shared project memory and guardrails for Claude Code, Cursor and Codex. Saves decisions, rules and failed approaches to JEVMEM.md in your repo, shared through git, and checks the agent's commands and edits against your rules, CLAUDE.md, AGENTS.md and Cursor rules before they run.",
+   "kind": "devtool",
+   "security_grade": "safe",
+   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -2119,7 +2119,7 @@
   {
    "repo_full_name": "dbreunig/building-with-jev-skill",
    "path": null,
-   "stars": 171,
+   "stars": 170,
    "description": "A skill for writing and improving programs that call Jev, TypeSafe's System One model",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2189,7 +2189,7 @@
   {
    "repo_full_name": "mizchi/jev-lint",
    "path": null,
-   "stars": 145,
+   "stars": 146,
    "description": "lint text in code by jev scorerer",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2229,7 +2229,7 @@
   {
    "repo_full_name": "nidhi-singh02/agent-router",
    "path": null,
-   "stars": 125,
+   "stars": 126,
    "description": "CLI that picks Cursor, Claude Code, Codex, or OpenCode + model/effort for a task, then launches it. Powered by Jev and Herdr",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2380,7 +2380,7 @@
    "repo_full_name": "Eliot5566/paper-radar",
    "path": null,
    "stars": 50,
-   "description": "Turn research interests or paper links into a ranked reading list in Claude. Retrieve public abstracts, keep reasons and sources, and export HTML/CSV/JSON/RSS. Uploadable skill; no separate model API key. CLI and scheduled Jev/Claude workflows also included.",
+   "description": "A daily paper radar for you and your coding agent: reads every new arXiv paper, keeps the few that match your plain-English interests, and says why. MCP server + Claude Code/Codex skills, free daily and weekly feeds.",
    "kind": "devtool",
    "security_grade": "safe",
    "language": "Python",
@@ -2469,7 +2469,7 @@
   {
    "repo_full_name": "erkamyaman/jev-enforce",
    "path": null,
-   "stars": 27,
+   "stars": 28,
    "description": "📏 Claude Code plugin that makes Claude follow your AGENTS.md: every reply and edit checked by TypeSafe Jev ✅",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2479,7 +2479,7 @@
   {
    "repo_full_name": "kushals256/jevcache",
    "path": null,
-   "stars": 24,
+   "stars": 25,
    "description": "MorrowCache: open-source semantic cache for OpenAI-compatible LLM APIs. Local proxy that reuses answers for paraphrased prompts and AI agent retries. npm: @kushalicious/jevcache",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2519,7 +2519,7 @@
   {
    "repo_full_name": "Das-rebel/a3m-router",
    "path": null,
-   "stars": 18,
+   "stars": 19,
    "description": "⚡ Adaptive multi-model LLM router — 80+ providers, pheromone-trail failover, parallel ensemble, semantic cache. Cuts AI costs 90%. Drop-in OpenAI proxy. Self-hosted.",
    "kind": "devtool",
    "security_grade": "safe",
@@ -2647,6 +2647,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "doronp/jevc",
+   "path": null,
+   "stars": 9,
+   "description": "Compile agent policy prose into deterministic verdict programs: narrow evidence questions for the model, the verdict computed in code. Install: npm i -g jev-compiler",
+   "kind": "devtool",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "okjpg/jev-hermes-router",
    "path": null,
    "stars": 9,
@@ -2665,16 +2675,6 @@
    "security_grade": "safe",
    "language": "JavaScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "doronp/jevc",
-   "path": null,
-   "stars": 8,
-   "description": "Compile agent policy prose into deterministic verdict programs: narrow evidence questions for the model, the verdict computed in code. Install: npm i -g jev-compiler",
-   "kind": "devtool",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "fabianboth/jevpipe",
@@ -2807,16 +2807,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "eyaltoledano/tokencrunch",
-   "path": null,
-   "stars": 5,
-   "description": "Ultra-fast 2.3 MB Rust context optimizer, Code Mode MCP, and Jev verbatim compactor for Antigravity (agy) & Claude Code",
-   "kind": "devtool",
-   "security_grade": "safe",
-   "language": "Rust",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "glud123/jev-assist",
    "path": null,
    "stars": 5,
@@ -2847,9 +2837,19 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "eyaltoledano/tokencrunch",
+   "path": null,
+   "stars": 4,
+   "description": "Ultra-fast 2.3 MB Rust context optimizer, Code Mode MCP, and Jev verbatim compactor for Antigravity (agy) & Claude Code",
+   "kind": "devtool",
+   "security_grade": "safe",
+   "language": "Rust",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "realZachi/pg-jev",
    "path": null,
-   "stars": 1395,
+   "stars": 1396,
    "description": "Ask your Postgres tables questions in plain language. A PostgreSQL extension powered by TypeSafe's Jev.",
    "kind": "sdk",
    "security_grade": "safe",
@@ -2859,7 +2859,7 @@
   {
    "repo_full_name": "juspay/neurolink",
    "path": null,
-   "stars": 185,
+   "stars": 184,
    "description": "The pipe layer of an AI nervous system — one interface connecting provider neurons to your application, across three inference types: generate, stream, and a calibrated decide (via TypeSafe Jev). MCP-native, voice (TTS/STT/realtime), RAG, memory, file processors. Powers Tara, Yama and Clairvoyance at Juspay.",
    "kind": "sdk",
    "security_grade": "safe",
@@ -2869,7 +2869,7 @@
   {
    "repo_full_name": "peterfriese/system-one-foundation-models",
    "path": null,
-   "stars": 136,
+   "stars": 135,
    "description": "A lightweight, native Swift 6 bridge integrating TypeSafe AI's Jev System One decision model into Apple's Foundation Models framework.",
    "kind": "sdk",
    "security_grade": "safe",
@@ -2879,7 +2879,7 @@
   {
    "repo_full_name": "pithings/advocaat",
    "path": null,
-   "stars": 109,
+   "stars": 108,
    "description": "A small, type-safe client for asking AI questions about your data, powered by TypeSafe Jev.",
    "kind": "sdk",
    "security_grade": "safe",
@@ -3319,7 +3319,7 @@
   {
    "repo_full_name": "OpenByteInc/QuantDinger",
    "path": null,
-   "stars": 14609,
+   "stars": 14629,
    "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
    "kind": "business",
    "security_grade": "safe",
@@ -3369,7 +3369,7 @@
   {
    "repo_full_name": "aowang-ai/jev-trade",
    "path": null,
-   "stars": 235,
+   "stars": 234,
    "description": "Live Jev trader on Hyperliquid",
    "kind": "business",
    "security_grade": "safe",
@@ -3409,7 +3409,7 @@
   {
    "repo_full_name": "shaharia-lab/jev-cli",
    "path": null,
-   "stars": 50,
+   "stars": 49,
    "description": "Command-line tool for TypeSafe AI's Jev model. Ask yes/no, multiple-choice and rubric questions about any text and get calibrated probabilities back. Answers become exit codes for shells and CI, JSON for scripts, and MCP tools for AI agents.",
    "kind": "business",
    "security_grade": "caution",
@@ -3499,7 +3499,7 @@
   {
    "repo_full_name": "anishfn/shapeshift",
    "path": null,
-   "stars": 1098,
+   "stars": 1099,
    "description": "An input that becomes what you mean: one text box that morphs into the right UI as you type. Powered by TypeSafe Jev, works offline.",
    "kind": "consumer",
    "security_grade": "safe",
@@ -3509,7 +3509,7 @@
   {
    "repo_full_name": "jev-chat/jev-chat-windows",
    "path": null,
-   "stars": 924,
+   "stars": 923,
    "description": "JevChat-Windows：聊天窗口旁挂的回复辅助。窗口截图 + 本地离线 OCR 读对方消息 → Jev 判断意图 → 3 条候选一键填入，发送永远手动",
    "kind": "consumer",
    "security_grade": "safe",
@@ -3519,7 +3519,7 @@
   {
    "repo_full_name": "shengjidaguai-china/goutoujunshi-chat",
    "path": null,
-   "stars": 805,
+   "stars": 807,
    "description": "狗头军师 Chat：Mac 微信读屏、关系分析与回复草稿悬浮窗",
    "kind": "consumer",
    "security_grade": "safe",
@@ -3539,7 +3539,7 @@
   {
    "repo_full_name": "MiaoWuNYA/rikkahub-sillytavern-android",
    "path": null,
-   "stars": 309,
+   "stars": 312,
    "description": "安卓AI聊天端:开箱即聊，无损导入酒馆卡，专属RP模式，高定制主题，创造模式，RAG记忆，缓存强省用量，防空回，主动信息，前端卡支持，QQbot，AI群聊，插件系统，强兼容中转站。手机移动端原生支持，求 Star 收藏⭐Android AI Chatbox: lossless SillyTavern card import, aggressive cache optimization, Jev decisions, multi-dimensional memory, anti-blank-reply, proactive messages, AI group chat, SillyTavern themes, plugin system, Native mobile.RikkaHub",
    "kind": "consumer",
    "security_grade": "safe",
@@ -3549,7 +3549,7 @@
   {
    "repo_full_name": "Liyucheng1997/332_lab-jev-chat",
    "path": null,
-   "stars": 177,
+   "stars": 176,
    "description": "Jev Chat Assistant for Windows - 电脑版微信意图判断与 DeepSeek 建议回复",
    "kind": "consumer",
    "security_grade": "safe",
@@ -3559,7 +3559,7 @@
   {
    "repo_full_name": "henryklunaris/hey-jev",
    "path": null,
-   "stars": 135,
+   "stars": 134,
    "description": null,
    "kind": "consumer",
    "security_grade": "safe",
@@ -3579,7 +3579,7 @@
   {
    "repo_full_name": "mrnugget/jev-shell-history",
    "path": null,
-   "stars": 120,
+   "stars": 121,
    "description": "Fish-style zsh history autosuggestions ranked by Jev (TypeSafe)",
    "kind": "consumer",
    "security_grade": "safe",
@@ -3599,7 +3599,7 @@
   {
    "repo_full_name": "Bewinxed/jevgpt",
    "path": null,
-   "stars": 32,
+   "stars": 33,
    "description": "A chatbot built on a model that cannot generate text (TypeSafe AI's Jev, driven autoregressively)",
    "kind": "consumer",
    "security_grade": "safe",
