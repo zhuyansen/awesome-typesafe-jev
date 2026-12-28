@@ -49,16 +49,6 @@
   "file": "Eliot5566__paper-radar.jpg",
   "still": "Eliot5566__paper-radar.jpg"
  },
- "Enntity/sparkscore": {
-  "repo": "Enntity/sparkscore",
-  "url": "https://raw.githubusercontent.com/Enntity/sparkscore/HEAD/docs/assets/demo-inbox.gif",
-  "alt": "Support tickets routed live: team, urgency, refund under the policy and needs-a-",
-  "score": 4.95,
-  "type": "image/gif",
-  "bytes": 3949276,
-  "file": "Enntity__sparkscore.gif",
-  "still": "Enntity__sparkscore.jpg"
- },
  "Mushroom-Systems/lichen-v1": {
   "repo": "Mushroom-Systems/lichen-v1",
   "url": "https://raw.githubusercontent.com/Mushroom-Systems/lichen-v1/HEAD/docs/images/stop-sign.jpg",
@@ -69,66 +59,6 @@
   "file": "Mushroom-Systems__lichen-v1.jpg",
   "still": "Mushroom-Systems__lichen-v1.jpg"
  },
- "OmniJev/Flide": {
-  "repo": "OmniJev/Flide",
-  "url": "https://raw.githubusercontent.com/OmniJev/Flide/HEAD/examples/answers.gif",
-  "alt": "An email and its eight answers, all from one forward pass",
-  "score": 2.5,
-  "type": "image/gif",
-  "bytes": 60167,
-  "file": "OmniJev__Flide.gif",
-  "still": "OmniJev__Flide.jpg"
- },
- "Seheta/netizen": {
-  "repo": "Seheta/netizen",
-  "url": "https://raw.githubusercontent.com/Seheta/netizen/HEAD/docs/header.webp",
-  "alt": "netizen: simulate online reactions",
-  "score": 0.0,
-  "type": "image/webp",
-  "bytes": 55760,
-  "file": "Seheta__netizen.jpg",
-  "still": "Seheta__netizen.jpg"
- },
- "Sheltercosmo/jev4pg": {
-  "repo": "Sheltercosmo/jev4pg",
-  "url": "https://raw.githubusercontent.com/Sheltercosmo/jev4pg/HEAD/docs/assets/product-tour.gif?v=b87ec970",
-  "alt": "Animated product tour: natural-language SQL, semantic filtering, text extraction",
-  "score": 2.85,
-  "type": "image/gif",
-  "bytes": 9955068,
-  "file": "Sheltercosmo__jev4pg.gif",
-  "still": "Sheltercosmo__jev4pg.jpg"
- },
- "Todmy/jevqa": {
-  "repo": "Todmy/jevqa",
-  "url": "https://raw.githubusercontent.com/Todmy/jevqa/HEAD/docs/demo.gif",
-  "alt": "jevqa run: checklist, exploration, flags, report.md",
-  "score": 2.5,
-  "type": "image/gif",
-  "bytes": 141491,
-  "file": "Todmy__jevqa.gif",
-  "still": "Todmy__jevqa.jpg"
- },
- "Valen-Team/Valen": {
-  "repo": "Valen-Team/Valen",
-  "url": "https://raw.githubusercontent.com/Valen-Team/Valen/HEAD/assets/demos/games/valen-sokoban-preview.gif",
-  "alt": "Valen solves a Sokoban puzzle.",
-  "score": 4.3,
-  "type": "image/gif",
-  "bytes": 483227,
-  "file": "Valen-Team__Valen.gif",
-  "still": "Valen-Team__Valen.jpg"
- },
- "adityajha2005/decisionkit": {
-  "repo": "adityajha2005/decisionkit",
-  "url": "https://raw.githubusercontent.com/adityajha2005/decisionkit/HEAD/docs/media/demo-claude-code.gif",
-  "alt": "Claude Code using the decisionkit plugin to triage three issues with Jev",
-  "score": 4.8,
-  "type": "image/gif",
-  "bytes": 320230,
-  "file": "adityajha2005__decisionkit.gif",
-  "still": "adityajha2005__decisionkit.jpg"
- },
  "alanhuangyoo/OpenJev": {
   "repo": "alanhuangyoo/OpenJev",
   "url": "https://raw.githubusercontent.com/alanhuangyoo/OpenJev/main/assets/teaser.png",
@@ -138,36 +68,6 @@
   "bytes": 53846,
   "file": "alanhuangyoo__OpenJev.jpg",
   "still": "alanhuangyoo__OpenJev.jpg"
- },
- "allebee/pytest-jev": {
-  "repo": "allebee/pytest-jev",
-  "url": "https://raw.githubusercontent.com/allebee/pytest-jev/main/docs/demo/demo.gif",
-  "alt": "A pytest run in which jev.expect fails: three of four claims about a support bot",
-  "score": 4.8,
-  "type": "image/gif",
-  "bytes": 55185,
-  "file": "allebee__pytest-jev.gif",
-  "still": "allebee__pytest-jev.jpg"
- },
- "dante01yoon/ComfyUI-SystemOne": {
-  "repo": "dante01yoon/ComfyUI-SystemOne",
-  "url": "https://raw.githubusercontent.com/dante01yoon/ComfyUI-SystemOne/HEAD/docs/media/style_router.gif",
-  "alt": "Style router demo",
-  "score": 5.0,
-  "type": "image/gif",
-  "bytes": 5056870,
-  "file": "dante01yoon__ComfyUI-SystemOne.gif",
-  "still": "dante01yoon__ComfyUI-SystemOne.jpg"
- },
- "devagrawal09/jev-review": {
-  "repo": "devagrawal09/jev-review",
-  "url": "https://raw.githubusercontent.com/devagrawal09/jev-review/HEAD/docs/dashboard.png",
-  "alt": "Jev Review dashboard",
-  "score": -2.5,
-  "type": "image/png",
-  "bytes": 129019,
-  "file": "devagrawal09__jev-review.jpg",
-  "still": "devagrawal09__jev-review.jpg"
  },
  "disler/pi-durable-news-agent": {
   "repo": "disler/pi-durable-news-agent",
@@ -188,16 +88,6 @@
   "bytes": 1012807,
   "file": "dongxinsuperman__jev-phone.gif",
   "still": "dongxinsuperman__jev-phone.jpg"
- },
- "dtunai/cu-Jev": {
-  "repo": "dtunai/cu-Jev",
-  "url": "https://raw.githubusercontent.com/dtunai/cu-Jev/HEAD/assets/starfighter.gif",
-  "alt": "cu-Jev Starfighter: Qwen3.5-4B flying a lane shooter through typed decisions",
-  "score": 2.95,
-  "type": "image/gif",
-  "bytes": 7715409,
-  "file": "dtunai__cu-Jev.gif",
-  "still": "dtunai__cu-Jev.jpg"
  },
  "egma-ai/jev-code-reviewer": {
   "repo": "egma-ai/jev-code-reviewer",
@@ -248,26 +138,6 @@
   "bytes": 1984500,
   "file": "jmagly__aiwg.jpg",
   "still": "jmagly__aiwg.jpg"
- },
- "logicore-code/TraceCell": {
-  "repo": "logicore-code/TraceCell",
-  "url": "https://raw.githubusercontent.com/logicore-code/TraceCell/HEAD/docs/images/workbench.png",
-  "alt": "TraceCell 证据账本工作台：五类单据的证据账本",
-  "score": 0.0,
-  "type": "image/png",
-  "bytes": 582261,
-  "file": "logicore-code__TraceCell.jpg",
-  "still": "logicore-code__TraceCell.jpg"
- },
- "mmornati/system-one-router": {
-  "repo": "mmornati/system-one-router",
-  "url": "https://raw.githubusercontent.com/mmornati/system-one-router/HEAD/docs/dashboard.png",
-  "alt": "Router dashboard: spend, savings, per-model cost and routing reasons",
-  "score": -2.7,
-  "type": "image/png",
-  "bytes": 155448,
-  "file": "mmornati__system-one-router.jpg",
-  "still": "mmornati__system-one-router.jpg"
  },
  "raydocs/egolite-jev": {
   "repo": "raydocs/egolite-jev",
