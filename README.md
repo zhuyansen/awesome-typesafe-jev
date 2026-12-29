@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Open-source projects built on **TypeSafe Jev**, the decision model: agents and computer use, developer tools, SDKs and MCP servers, classification apps, and open replicas. 364 repos, each one read and security-graded by [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top).
+Open-source projects built on **TypeSafe Jev**, the decision model: agents and computer use, developer tools, SDKs and MCP servers, classification apps, and open replicas. 365 repos, each one read and security-graded by [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top).
 
 Live page with filters: **[https://agentskillshub.top/best/typesafe-jev/](https://agentskillshub.top/best/typesafe-jev/)** · refreshed every 8 hours
 
@@ -28,12 +28,12 @@ Whichever you pick: every project that ran did so on a few Jev calls costing a f
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><b>🧱 Jev frameworks</b><br><sub>75 repos</sub><br><br><a href="https://github.com/disler/pi-durable-news-agent"><img src="assets/previews/disler__pi-durable-news-agent.jpg" width="260" alt="disler/pi-durable-news-agent"></a><br><sub>Platforms and harnesses that cover many uses of Jev.</sub><br><a href="#type-general"><b>View the list →</b></a></td>
-<td align="center" valign="top" width="33%"><b>🔁 Open Jev replicas</b><br><sub>73 repos</sub><br><br><a href="https://github.com/Algorythm-Canada/OpenJevSwift"><img src="assets/previews/Algorythm-Canada__OpenJevSwift.gif" width="260" alt="Algorythm-Canada/OpenJevSwift"></a><br><sub>Open models and servers that reproduce or replace Jev, to self-host.</sub><br><a href="#type-replica"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🧱 Jev frameworks</b><br><sub>75 repos</sub><br><br><a href="https://github.com/dante01yoon/ComfyUI-SystemOne"><img src="assets/previews/dante01yoon__ComfyUI-SystemOne.gif" width="260" alt="dante01yoon/ComfyUI-SystemOne"></a><br><sub>Platforms and harnesses that cover many uses of Jev.</sub><br><a href="#type-general"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🔁 Open Jev replicas</b><br><sub>74 repos</sub><br><br><a href="https://github.com/slavabars/decision-cascade"><img src="assets/previews/slavabars__decision-cascade.gif" width="260" alt="slavabars/decision-cascade"></a><br><sub>Open models and servers that reproduce or replace Jev, to self-host.</sub><br><a href="#type-replica"><b>View the list →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🤖 Jev agents & computer use</b><br><sub>35 repos</sub><br><br><a href="https://github.com/0x7067/jev-browse"><img src="assets/previews/0x7067__jev-browse.gif" width="260" alt="0x7067/jev-browse"></a><br><sub>Agents that act: browser and computer use, games, task runners.</sub><br><a href="#type-agent"><b>View the list →</b></a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><b>🧩 Jev developer tools</b><br><sub>98 repos</sub><br><br><a href="https://github.com/Arindam200/fr"><img src="assets/previews/Arindam200__fr.gif" width="260" alt="Arindam200/fr"></a><br><sub>Coding-agent plugins, code search and review, routing, context compaction.</sub><br><a href="#type-devtool"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🧩 Jev developer tools</b><br><sub>98 repos</sub><br><br><a href="https://github.com/adityajha2005/decisionkit"><img src="assets/previews/adityajha2005__decisionkit.gif" width="260" alt="adityajha2005/decisionkit"></a><br><sub>Coding-agent plugins, code search and review, routing, context compaction.</sub><br><a href="#type-devtool"><b>View the list →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🔌 Jev SDKs, MCP & APIs</b><br><sub>47 repos</sub><br><br><a href="https://github.com/dongxinsuperman/jev-phone"><img src="assets/previews/dongxinsuperman__jev-phone.gif" width="260" alt="dongxinsuperman/jev-phone"></a><br><sub>Client libraries, MCP servers and local endpoints for calling Jev.</sub><br><a href="#type-sdk"><b>View the list →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🏷 Classification & business</b><br><sub>18 repos</sub><br><br><a href="https://github.com/zzsong1023/jev-market-reflex"><img src="assets/previews/zzsong1023__jev-market-reflex.gif" width="260" alt="zzsong1023/jev-market-reflex"></a><br><sub>Document classification, finance, trading, support triage.</sub><br><a href="#type-business"><b>View the list →</b></a></td>
 </tr>
@@ -46,7 +46,7 @@ Whichever you pick: every project that ran did so on a few Jev calls costing a f
 
 - [🧪 Tested end to end](#tested)
 - [🧱 Jev frameworks](#type-general) (75)
-- [🔁 Open Jev replicas](#type-replica) (73)
+- [🔁 Open Jev replicas](#type-replica) (74)
 - [🤖 Jev agents & computer use](#type-agent) (35)
 - [🧩 Jev developer tools](#type-devtool) (98)
 - [🔌 Jev SDKs, MCP & APIs](#type-sdk) (47)
@@ -93,7 +93,9 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 [Open this type on the live page, sorted by stars →](https://agentskillshub.top/best/typesafe-jev/#type-general)
 
 <table><tr>
+<td align="center" valign="top"><a href="https://github.com/Sheltercosmo/jev4pg"><img src="assets/previews/Sheltercosmo__jev4pg.gif" width="260" alt="Sheltercosmo/jev4pg"></a><br><sub><a href="https://github.com/Sheltercosmo/jev4pg">Sheltercosmo/jev4pg</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/jmagly/aiwg"><img src="assets/previews/jmagly__aiwg.jpg" width="260" alt="jmagly/aiwg"></a><br><sub><a href="https://github.com/jmagly/aiwg">jmagly/aiwg</a></sub></td>
+<td align="center" valign="top"><a href="https://github.com/disler/pi-durable-news-agent"><img src="assets/previews/disler__pi-durable-news-agent.jpg" width="260" alt="disler/pi-durable-news-agent"></a><br><sub><a href="https://github.com/disler/pi-durable-news-agent">disler/pi-durable-news-agent</a></sub></td>
 </tr></table>
 
 | Repo | Stars | What it does | Security |
@@ -101,7 +103,7 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [nokia-applied-research/AnyJev](https://github.com/nokia-applied-research/AnyJev) | 1.8k | Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating, welcome any issue and PR request) | [SAFE](https://agentskillshub.top/skill/nokia-applied-research/AnyJev/) |
 | [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | 1.4k | Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex) | [SAFE](https://agentskillshub.top/skill/kerpopule/hermes-jev-skills/) |
 | [datawhalechina/jev-cookbook](https://github.com/datawhalechina/jev-cookbook) | 747 | 面向 System One 决策模型的开源中文教程与评测库：实测 Jev 1.16、Gemini Decision 2 与 GPT-6 Luna（文本 + 视觉），含多模态实验室与 Laya RLCD 微调。 | [SAFE](https://agentskillshub.top/skill/datawhalechina/jev-cookbook/) |
-| [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova) | 628 | Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev | [SAFE](https://agentskillshub.top/skill/anteloc/ldraw-nova/) |
+| [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova) | 629 | Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev | [SAFE](https://agentskillshub.top/skill/anteloc/ldraw-nova/) |
 | [jkudish/jev-mcp](https://github.com/jkudish/jev-mcp) | 610 | Fast, cheap, typed judgments from TypeSafe's Jev model, as MCP tools. | [SAFE](https://agentskillshub.top/skill/jkudish/jev-mcp/) |
 | [superagents-lab/jev-search](https://github.com/superagents-lab/jev-search) | 572 | Search the web with TypeSafe's Jev: source selection, query understanding and relevance ranking. Built with Search1API. | [SAFE](https://agentskillshub.top/skill/superagents-lab/jev-search/) |
 | [TianyuCodings/JevHarness](https://github.com/TianyuCodings/JevHarness) | 537 | LLM-authored task-specific Jev harnesses with optional full-trajectory reward reflection and GEPA evolution. | [SAFE](https://agentskillshub.top/skill/TianyuCodings/JevHarness/) |
@@ -116,7 +118,7 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [jmagly/aiwg](https://github.com/jmagly/aiwg) | 240 | Reusable project context and specialist workflows for the AI tools you already use. Agents, skills, rules and MCP tools for Claude Code, Codex, Copil… | [SAFE](https://agentskillshub.top/skill/jmagly/aiwg/) |
 | [HarnessRouter/SystemOneHarness](https://github.com/HarnessRouter/SystemOneHarness) | 200 | The System One harness for System One models. Run Jev and other System One models locally or directly on HarnessRouter.ai. | [SAFE](https://agentskillshub.top/skill/HarnessRouter/SystemOneHarness/) |
 | [disler/pi-durable-news-agent](https://github.com/disler/pi-durable-news-agent) | 200 | A proactive pi-durable news agent that sweeps on a cron tick and ranks every story as Hype, Facts and Signal with jev. Runs on your Mac, an always-on… | [SAFE](https://agentskillshub.top/skill/disler/pi-durable-news-agent/) |
-| [jexp/neo4jev](https://github.com/jexp/neo4jev) | 197 | Typesafe.ai System One Model Jev navigating a Neo4j graph by using a classifier over neighbouring relationships | [SAFE](https://agentskillshub.top/skill/jexp/neo4jev/) |
+| [jexp/neo4jev](https://github.com/jexp/neo4jev) | 198 | Typesafe.ai System One Model Jev navigating a Neo4j graph by using a classifier over neighbouring relationships | [SAFE](https://agentskillshub.top/skill/jexp/neo4jev/) |
 | [artemnovitckii/creator-lab](https://github.com/artemnovitckii/creator-lab) | 190 | Research Instagram Reel scripts with Apify, Jev, and Fireworks or Groq. Bring your own keys, compare hooks, and record the patterns. | [SAFE](https://agentskillshub.top/skill/artemnovitckii/creator-lab/) |
 | [ThinkFlowLab/system1-agents](https://github.com/ThinkFlowLab/system1-agents) | 189 | System 1 decision models (Jev, Laya, Cua-S1) as brain for agents: Browser use, computer use, games and robotics | [SAFE](https://agentskillshub.top/skill/ThinkFlowLab/system1-agents/) |
 | [uehaj/sys1grep](https://github.com/uehaj/sys1grep) | 158 | grep by meaning, across languages. TypeSafe Jev scores every line against a meaning; combine meanings with AND/OR/NOT. 意味で探す grep。日本語で英語を、英語で日本語を検索できる | [SAFE](https://agentskillshub.top/skill/uehaj/sys1grep/) |
@@ -180,9 +182,9 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 [Open this type on the live page, sorted by stars →](https://agentskillshub.top/best/typesafe-jev/#type-replica)
 
 <table><tr>
+<td align="center" valign="top"><a href="https://github.com/Valen-Team/Valen"><img src="assets/previews/Valen-Team__Valen.gif" width="260" alt="Valen-Team/Valen"></a><br><sub><a href="https://github.com/Valen-Team/Valen">Valen-Team/Valen</a></sub></td>
+<td align="center" valign="top"><a href="https://github.com/OmniJev/Flide"><img src="assets/previews/OmniJev__Flide.gif" width="260" alt="OmniJev/Flide"></a><br><sub><a href="https://github.com/OmniJev/Flide">OmniJev/Flide</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/taeold/djev-run"><img src="assets/previews/taeold__djev-run.gif" width="260" alt="taeold/djev-run"></a><br><sub><a href="https://github.com/taeold/djev-run">taeold/djev-run</a></sub></td>
-<td align="center" valign="top"><a href="https://github.com/slavabars/decision-cascade"><img src="assets/previews/slavabars__decision-cascade.gif" width="260" alt="slavabars/decision-cascade"></a><br><sub><a href="https://github.com/slavabars/decision-cascade">slavabars/decision-cascade</a></sub></td>
-<td align="center" valign="top"><a href="https://github.com/alanhuangyoo/OpenJev"><img src="assets/previews/alanhuangyoo__OpenJev.jpg" width="260" alt="alanhuangyoo/OpenJev"></a><br><sub><a href="https://github.com/alanhuangyoo/OpenJev">alanhuangyoo/OpenJev</a></sub></td>
 </tr></table>
 
 | Repo | Stars | What it does | Security |
@@ -193,26 +195,26 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya) | 1.5k | Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, c… | [SAFE](https://agentskillshub.top/skill/ollaya-dev/ollaya/) |
 | [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike) | 1.4k |  | [SAFE](https://agentskillshub.top/skill/vinnylarouge/jevlike/) |
 | [receptron/laya](https://github.com/receptron/laya) | 1.1k | Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime | [SAFE](https://agentskillshub.top/skill/receptron/laya/) |
-| [Rizzo-AI-Academy/rizzo-flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) | 990 | The open, local take on Jev: typed decisions from an LLM, without generating a single token | [SAFE](https://agentskillshub.top/skill/Rizzo-AI-Academy/rizzo-flow/) |
-| [mode-io/vllm-jev](https://github.com/mode-io/vllm-jev) | 976 | Native vLLM serving for Jev decision models | [SAFE](https://agentskillshub.top/skill/mode-io/vllm-jev/) |
+| [Rizzo-AI-Academy/rizzo-flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) | 992 | The open, local take on Jev: typed decisions from an LLM, without generating a single token | [SAFE](https://agentskillshub.top/skill/Rizzo-AI-Academy/rizzo-flow/) |
+| [mode-io/vllm-jev](https://github.com/mode-io/vllm-jev) | 982 | Native vLLM serving for Jev decision models | [SAFE](https://agentskillshub.top/skill/mode-io/vllm-jev/) |
 | [Valen-Team/Valen](https://github.com/Valen-Team/Valen) | 967 | Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding… | [SAFE](https://agentskillshub.top/skill/Valen-Team/Valen/) |
 | [wfzyx/von](https://github.com/wfzyx/von) | 920 | The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev. | [SAFE](https://agentskillshub.top/skill/wfzyx/von/) |
 | [razorback16/openjev](https://github.com/razorback16/openjev) | 823 | Open, Jev-compatible System One decision server on DiffusionGemma | [SAFE](https://agentskillshub.top/skill/razorback16/openjev/) |
 | [featherless-ai/simple-jev](https://github.com/featherless-ai/simple-jev) | 670 | Turn any open model into a classifier/jev endpoint | [SAFE](https://agentskillshub.top/skill/featherless-ai/simple-jev/) |
-| [OmniJev/Flide](https://github.com/OmniJev/Flide) | 637 | 🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang | [SAFE](https://agentskillshub.top/skill/OmniJev/Flide/) |
+| [OmniJev/Flide](https://github.com/OmniJev/Flide) | 639 | 🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang | [SAFE](https://agentskillshub.top/skill/OmniJev/Flide/) |
 | [taeold/djev-run](https://github.com/taeold/djev-run) | 589 | Serve the experimental DiffusionGemma-Jev diffusion model on Cloud Run GPUs (vLLM, RTX PRO 6000), with demo apps and published benchmarks. | [SAFE](https://agentskillshub.top/skill/taeold/djev-run/) |
-| [Yinsongxu/LLM2Jev](https://github.com/Yinsongxu/LLM2Jev) | 503 | Turn local language models into Jev-style structured decision models. Get results from text and images with prefill alone—no token-by-token decoding… | [SAFE](https://agentskillshub.top/skill/Yinsongxu/LLM2Jev/) |
+| [Yinsongxu/LLM2Jev](https://github.com/Yinsongxu/LLM2Jev) | 504 | Turn local language models into Jev-style structured decision models. Get results from text and images with prefill alone—no token-by-token decoding… | [SAFE](https://agentskillshub.top/skill/Yinsongxu/LLM2Jev/) |
 | [PostHog/jeeves](https://github.com/PostHog/jeeves) | 480 | Jeeves – Reasoning improves Jev-like decision models | [SAFE](https://agentskillshub.top/skill/PostHog/jeeves/) |
 | [Zefan-Cai/Open-Jev](https://github.com/Zefan-Cai/Open-Jev) | 461 |  | [SAFE](https://agentskillshub.top/skill/Zefan-Cai/Open-Jev/) |
-| [mohit67890/imajev](https://github.com/mohit67890/imajev) | 449 | Open Jev-style typed-decision model that also takes images: photo + app state + typed questions in, calibrated probabilities out, locally. | [SAFE](https://agentskillshub.top/skill/mohit67890/imajev/) |
-| [jiwidi/jiwo](https://github.com/jiwidi/jiwo) | 339 | Small decision models (jev style) for latency critical scenarios | [SAFE](https://agentskillshub.top/skill/jiwidi/jiwo/) |
+| [mohit67890/imajev](https://github.com/mohit67890/imajev) | 450 | Open Jev-style typed-decision model that also takes images: photo + app state + typed questions in, calibrated probabilities out, locally. | [SAFE](https://agentskillshub.top/skill/mohit67890/imajev/) |
+| [jiwidi/jiwo](https://github.com/jiwidi/jiwo) | 341 | Small decision models (jev style) for latency critical scenarios | [SAFE](https://agentskillshub.top/skill/jiwidi/jiwo/) |
 | [ekzhang/openjev-sglang](https://github.com/ekzhang/openjev-sglang) | 333 | Jev-compatible API endpoint based on open models (prefill-only) | [SAFE](https://agentskillshub.top/skill/ekzhang/openjev-sglang/) |
 | [logan-markewich/jeff](https://github.com/logan-markewich/jeff) | 323 | A self-hosted drop-in replacement for TypeSafe's jev, powered by GliFormer. | [SAFE](https://agentskillshub.top/skill/logan-markewich/jeff/) |
-| [togethercomputer/tev1](https://github.com/togethercomputer/tev1) | 284 | Open-weight, Jev-inspired decision model finetuned on top of Qwen3.5 4B | [SAFE](https://agentskillshub.top/skill/togethercomputer/tev1/) |
+| [togethercomputer/tev1](https://github.com/togethercomputer/tev1) | 285 | Open-weight, Jev-inspired decision model finetuned on top of Qwen3.5 4B | [SAFE](https://agentskillshub.top/skill/togethercomputer/tev1/) |
 | [SiliconLabAI/OpenJev](https://github.com/SiliconLabAI/OpenJev) | 189 | OpenSource Jev | [SAFE](https://agentskillshub.top/skill/SiliconLabAI/OpenJev/) |
-| [tinnel123666888/OmniJev](https://github.com/tinnel123666888/OmniJev) | 181 |  | [SAFE](https://agentskillshub.top/skill/tinnel123666888/OmniJev/) |
+| [tinnel123666888/OmniJev](https://github.com/tinnel123666888/OmniJev) | 182 |  | [SAFE](https://agentskillshub.top/skill/tinnel123666888/OmniJev/) |
+| [allebee/jevk5](https://github.com/allebee/jevk5) | 178 | JevK5: open-weight alternative to TypeSafe Jev. Typed decisions with probabilities in one forward pass; Apache-2.0 weights and code. | [SAFE](https://agentskillshub.top/skill/allebee/jevk5/) |
 | [kshetrajna12/reflex](https://github.com/kshetrajna12/reflex) | 178 | A small open decision model: state + typed questions -> calibrated probabilities. A Jev / System One re-creation on Qwen3.5. | [SAFE](https://agentskillshub.top/skill/kshetrajna12/reflex/) |
-| [allebee/jevk5](https://github.com/allebee/jevk5) | 177 | JevK5: open-weight alternative to TypeSafe Jev. Typed decisions with probabilities in one forward pass; Apache-2.0 weights and code. | [SAFE](https://agentskillshub.top/skill/allebee/jevk5/) |
 | [kyegomez/open-jev](https://github.com/kyegomez/open-jev) | 169 | an open-source, from-first-principles reconstruction of the ideas behind TypeSafe AI's Jev, written in pytorch | [SAFE](https://agentskillshub.top/skill/kyegomez/open-jev/) |
 | [zwliJay/jev-forge](https://github.com/zwliJay/jev-forge) | 165 | An open training and inference stack for Jev-style decision models. Train models to score dynamic candidate branches from a shared prefix, with suppo… | [SAFE](https://agentskillshub.top/skill/zwliJay/jev-forge/) |
 | [daseinlabs/open-jev](https://github.com/daseinlabs/open-jev) | 136 | Open Jev implementation with custom finetuning | [SAFE](https://agentskillshub.top/skill/daseinlabs/open-jev/) |
@@ -229,8 +231,8 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [bladedevoff/stuntd](https://github.com/bladedevoff/stuntd) | 77 | Local proxy that learns your app's typed LLM decisions and answers them with a Laya head. Jev and OpenAI compatible. | [CAUTION](https://agentskillshub.top/skill/bladedevoff/stuntd/) |
 | [SAGAR-TAMANG/sarvam-jev](https://github.com/SAGAR-TAMANG/sarvam-jev) | 66 | Generation-free typed decisions on Indic LLMs. An open Jev-style inference engine on sarvam-1: constrained logit readout instead of autoregressive JS… | [SAFE](https://agentskillshub.top/skill/SAGAR-TAMANG/sarvam-jev/) |
 | [fidecastro/jevify](https://github.com/fidecastro/jevify) | 60 | Supersimple way to serve LLMs as a Jev-like endpoint | [SAFE](https://agentskillshub.top/skill/fidecastro/jevify/) |
-| [Mushroom-Systems/lichen-v1](https://github.com/Mushroom-Systems/lichen-v1) | 59 | A local, API-compatible replacement for Jev, TypeSafe's System One model | [SAFE](https://agentskillshub.top/skill/Mushroom-Systems/lichen-v1/) |
-| [nico-martin/open-jev](https://github.com/nico-martin/open-jev) | 51 | open-jev is a browser-focused TypeScript library for typed decisions: one piece of text (the state) plus any number of typed questions go in, and one… | [SAFE](https://agentskillshub.top/skill/nico-martin/open-jev/) |
+| [Mushroom-Systems/lichen-v1](https://github.com/Mushroom-Systems/lichen-v1) | 58 | A local, API-compatible replacement for Jev, TypeSafe's System One model | [SAFE](https://agentskillshub.top/skill/Mushroom-Systems/lichen-v1/) |
+| [nico-martin/open-jev](https://github.com/nico-martin/open-jev) | 52 | open-jev is a browser-focused TypeScript library for typed decisions: one piece of text (the state) plus any number of typed questions go in, and one… | [SAFE](https://agentskillshub.top/skill/nico-martin/open-jev/) |
 | [hunkim/solar-mini4-jev](https://github.com/hunkim/solar-mini4-jev) | 44 |  | [SAFE](https://agentskillshub.top/skill/hunkim/solar-mini4-jev/) |
 | [0xBakeer/arbiter](https://github.com/0xBakeer/arbiter) | 36 | Serve typed-decision (System 1) models — Laya or your own — on NVIDIA GPUs or Apple Silicon, with a Jev-compatible API and coding-agent integrations | [SAFE](https://agentskillshub.top/skill/0xBakeer/arbiter/) |
 | [Xiaooolong/vev](https://github.com/Xiaooolong/vev) | 36 | Jev-like decision models that can also see images — open weights on Qwen3.5, run on your own GPU | [SAFE](https://agentskillshub.top/skill/Xiaooolong/vev/) |
@@ -238,7 +240,7 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [GPT-AGI/OpenJev](https://github.com/GPT-AGI/OpenJev) | 33 | Opensource Jev | [SAFE](https://agentskillshub.top/skill/GPT-AGI/OpenJev/) |
 | [ankit-aglawe/tinyjev](https://github.com/ankit-aglawe/tinyjev) | 29 | A tiny jev-like model that answers Choice, Score and Noul questions in one forward pass and returns calibrated probabilities. MLX or PyTorch, fully o… | [SAFE](https://agentskillshub.top/skill/ankit-aglawe/tinyjev/) |
 | [afshinm/laya-mps](https://github.com/afshinm/laya-mps) | 28 | Run Jev-style typed decisions locally on your Mac with low RAM usage and fast responses | [SAFE](https://agentskillshub.top/skill/afshinm/laya-mps/) |
-| [shibing624/train-jev](https://github.com/shibing624/train-jev) | 27 | Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving. 在 Qwen 上训练 JEV… | [SAFE](https://agentskillshub.top/skill/shibing624/train-jev/) |
+| [shibing624/train-jev](https://github.com/shibing624/train-jev) | 28 | Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving. 在 Qwen 上训练 JEV… | [SAFE](https://agentskillshub.top/skill/shibing624/train-jev/) |
 | [Enntity/sparkscore](https://github.com/Enntity/sparkscore) | 25 | Local typed decisions on DGX Spark with Glitter (D3-Ultra 27B for text/images, Nemotron 3.5 Decision 8B for text) | [SAFE](https://agentskillshub.top/skill/Enntity/sparkscore/) |
 | [rorshopping/jev-on-a-laptop](https://github.com/rorshopping/jev-on-a-laptop) | 25 | Unofficial study: Jev-style parallel typed decisions on stock 1.5B-8B models on an Apple Silicon laptop. Benchmarks, research notes, and a Hugging Fa… | [SAFE](https://agentskillshub.top/skill/rorshopping/jev-on-a-laptop/) |
 | [Endgame-Labs/understudy](https://github.com/Endgame-Labs/understudy) | 20 | A drop-in, CPU-only proxy for System One models (Jev, Rune, Clef). It learns each repeated question from the lead, then answers it itself. | [SAFE](https://agentskillshub.top/skill/Endgame-Labs/understudy/) |
@@ -260,6 +262,7 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [dtunai/cu-Jev](https://github.com/dtunai/cu-Jev) | 5 | cuda-Jev — a CUDA-native Jev System One decision inference engine. Jev compatible API, examples, and reproducible benchmarks. | [CAUTION](https://agentskillshub.top/skill/dtunai/cu-Jev/) |
 | [newfull5/malkuth](https://github.com/newfull5/malkuth) | 5 | Jev like System One decision models for multilingual | [SAFE](https://agentskillshub.top/skill/newfull5/malkuth/) |
 | [rreinold/jev-serve](https://github.com/rreinold/jev-serve) | 5 | Single logit inference runtime for all LLM models | [SAFE](https://agentskillshub.top/skill/rreinold/jev-serve/) |
+| [tamkimd/tamev](https://github.com/tamkimd/tamev) | 5 | Open-source multi-device Jev-like decision models you can train and run yourself: 5.33 ms on one CPU thread. Apache-2.0. | [SAFE](https://agentskillshub.top/skill/tamkimd/tamev/) |
 
 <a id="type-agent"></a>
 ## 🤖 Jev agents & computer use
@@ -268,21 +271,22 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 
 <table><tr>
 <td align="center" valign="top"><a href="https://github.com/sedum-dev/sedum"><img src="assets/previews/sedum-dev__sedum.gif" width="260" alt="sedum-dev/sedum"></a><br><sub><a href="https://github.com/sedum-dev/sedum">sedum-dev/sedum</a></sub></td>
+<td align="center" valign="top"><a href="https://github.com/Todmy/jevqa"><img src="assets/previews/Todmy__jevqa.gif" width="260" alt="Todmy/jevqa"></a><br><sub><a href="https://github.com/Todmy/jevqa">Todmy/jevqa</a></sub></td>
 </tr></table>
 
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
-| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 25.1k | Fastest and cheapest web agent | [SAFE](https://agentskillshub.top/skill/browser-use/jev-ultrafast/) |
+| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 25.2k | Fastest and cheapest web agent | [SAFE](https://agentskillshub.top/skill/browser-use/jev-ultrafast/) |
 | [awlevin/typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | 1.3k | Computer use for about $0.0002 a step: OCR the screen, classify the next action with TypeSafe, click. macOS. | [SAFE](https://agentskillshub.top/skill/awlevin/typesafe-computer-use/) |
-| [Sac-Y/Jev-cu](https://github.com/Sac-Y/Jev-cu) | 638 |  | [SAFE](https://agentskillshub.top/skill/Sac-Y/Jev-cu/) |
+| [Sac-Y/Jev-cu](https://github.com/Sac-Y/Jev-cu) | 639 |  | [SAFE](https://agentskillshub.top/skill/Sac-Y/Jev-cu/) |
 | [rmalde/minecraft-agent](https://github.com/rmalde/minecraft-agent) | 615 | Astra planner and JEV controller for Minecraft, with native recording, tested routes, and run verification. | [SAFE](https://agentskillshub.top/skill/rmalde/minecraft-agent/) |
 | [droidrun/mobile-jev](https://github.com/droidrun/mobile-jev) | 493 | Local agent runtime for Mobilerun. Turn plain-language goals into actions on Android and iOS phones: run a fast decision model, a planner/executor, o… | [SAFE](https://agentskillshub.top/skill/droidrun/mobile-jev/) |
 | [fhshaik/typesafe-mario](https://github.com/fhshaik/typesafe-mario) | 469 | A TypeSafe/Jev agent that plays Super Mario Bros. from structured emulator state. | [SAFE](https://agentskillshub.top/skill/fhshaik/typesafe-mario/) |
 | [moritzkremb/jev-voice-browser](https://github.com/moritzkremb/jev-voice-browser) | 437 | Control a real browser by voice. Jev (TypeSafe System One) decides intent + target in ~300 ms per spoken word; Playwright acts — often before you fin… | [SAFE](https://agentskillshub.top/skill/moritzkremb/jev-voice-browser/) |
 | [jkudish/jev-browser](https://github.com/jkudish/jev-browser) | 386 | Browser use using Typesafe's Jev model | [SAFE](https://agentskillshub.top/skill/jkudish/jev-browser/) |
-| [FBddcz/embodied-jev](https://github.com/FBddcz/embodied-jev) | 345 | EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs | [SAFE](https://agentskillshub.top/skill/FBddcz/embodied-jev/) |
+| [FBddcz/embodied-jev](https://github.com/FBddcz/embodied-jev) | 346 | EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs | [SAFE](https://agentskillshub.top/skill/FBddcz/embodied-jev/) |
 | [OmniJev/OneJev](https://github.com/OmniJev/OneJev) | 339 | 🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass. | [SAFE](https://agentskillshub.top/skill/OmniJev/OneJev/) |
-| [socai-io/jev-social](https://github.com/socai-io/jev-social) | 256 | Open-source, local-first social media research agent for Instagram, TikTok, and LinkedIn. Jev routes read-only steps; socai CLI captures cited browse… | [SAFE](https://agentskillshub.top/skill/socai-io/jev-social/) |
+| [socai-io/jev-social](https://github.com/socai-io/jev-social) | 257 | Open-source, local-first social media research agent for Instagram, TikTok, and LinkedIn. Jev routes read-only steps; socai CLI captures cited browse… | [SAFE](https://agentskillshub.top/skill/socai-io/jev-social/) |
 | [standardagents/jevpilot](https://github.com/standardagents/jevpilot) | 243 | A playable Three.js driving simulator with Jev-powered autopilot | [SAFE](https://agentskillshub.top/skill/standardagents/jevpilot/) |
 | [agent-labs-dev/fastbrowse](https://github.com/agent-labs-dev/fastbrowse) | 240 | A fast browser agent: Jev picks each action from what is on the page, an LLM reads and plans, and every claim in an answer cites a quote from the pag… | [SAFE](https://agentskillshub.top/skill/agent-labs-dev/fastbrowse/) |
 | [kevinbadi/jev-voice](https://github.com/kevinbadi/jev-voice) | 143 | Talk to your Mac. Local whisper.cpp + one Jev (TypeSafe) call per command + macOS automation. | [SAFE](https://agentskillshub.top/skill/kevinbadi/jev-voice/) |
@@ -315,8 +319,8 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 
 <table><tr>
 <td align="center" valign="top"><a href="https://github.com/AgriciDaniel/jev-seo"><img src="assets/previews/AgriciDaniel__jev-seo.jpg" width="260" alt="AgriciDaniel/jev-seo"></a><br><sub><a href="https://github.com/AgriciDaniel/jev-seo">AgriciDaniel/jev-seo</a></sub></td>
+<td align="center" valign="top"><a href="https://github.com/devagrawal09/jev-review"><img src="assets/previews/devagrawal09__jev-review.jpg" width="260" alt="devagrawal09/jev-review"></a><br><sub><a href="https://github.com/devagrawal09/jev-review">devagrawal09/jev-review</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/flaviomartil/herdr-jev"><img src="assets/previews/flaviomartil__herdr-jev.jpg" width="260" alt="flaviomartil/herdr-jev"></a><br><sub><a href="https://github.com/flaviomartil/herdr-jev">flaviomartil/herdr-jev</a></sub></td>
-<td align="center" valign="top"><a href="https://github.com/egma-ai/jev-code-reviewer"><img src="assets/previews/egma-ai__jev-code-reviewer.jpg" width="260" alt="egma-ai/jev-code-reviewer"></a><br><sub><a href="https://github.com/egma-ai/jev-code-reviewer">egma-ai/jev-code-reviewer</a></sub></td>
 </tr></table>
 
 | Repo | Stars | What it does | Security |
@@ -329,16 +333,16 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [momozi1996/momo-code](https://github.com/momozi1996/momo-code) | 1.0k | MOMO CODE — RSI *JEV*Pi --AI coding agent that evolves with you | [SAFE](https://agentskillshub.top/skill/momozi1996/momo-code/) |
 | [thruwire/foreman](https://github.com/thruwire/foreman) | 871 | An agent supervisor and software factory foreman powered by decision models | [SAFE](https://agentskillshub.top/skill/thruwire/foreman/) |
 | [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) | 713 | A staged code-review workflow and local dashboard built with TypeSafe Jev. | [SAFE](https://agentskillshub.top/skill/devagrawal09/jev-review/) |
-| [gargpratyush/jev-router](https://github.com/gargpratyush/jev-router) | 689 | Route to the cheapest model in claude code for your task using jev-router | [SAFE](https://agentskillshub.top/skill/gargpratyush/jev-router/) |
+| [gargpratyush/jev-router](https://github.com/gargpratyush/jev-router) | 688 | Route to the cheapest model in claude code for your task using jev-router | [SAFE](https://agentskillshub.top/skill/gargpratyush/jev-router/) |
 | [BillionsBobby/JevRouter](https://github.com/BillionsBobby/JevRouter) | 478 | A lightweight Jev-powered router for models, tools, and subagents | [SAFE](https://agentskillshub.top/skill/BillionsBobby/JevRouter/) |
-| [notque/vexjoy-agent](https://github.com/notque/vexjoy-agent) | 458 | VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with reviews, tests… | [SAFE](https://agentskillshub.top/skill/notque/vexjoy-agent/) |
+| [notque/vexjoy-agent](https://github.com/notque/vexjoy-agent) | 459 | VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with reviews, tests… | [SAFE](https://agentskillshub.top/skill/notque/vexjoy-agent/) |
 | [codejunkie99/keel](https://github.com/codejunkie99/keel) | 392 | Local-first macOS coding workspace with local Laya and optional Jev decision selection | [SAFE](https://agentskillshub.top/skill/codejunkie99/keel/) |
 | [malevrigns/agent-jev](https://github.com/malevrigns/agent-jev) | 377 | AgentJev-0.6B - a fast 'System One' decision model for AI Agents: feed it any unstructured state (diffs, traces, logs) and structured questions, get… | [SAFE](https://agentskillshub.top/skill/malevrigns/agent-jev/) |
 | [itsmostafa/system-one-connector](https://github.com/itsmostafa/system-one-connector) | 369 | System One MCP connector to evaluate anything fast and cheap. Give your AI agent direct access to models like: Jev, D1, CLM and Laya | [SAFE](https://agentskillshub.top/skill/itsmostafa/system-one-connector/) |
 | [vinilana/jev-gateway](https://github.com/vinilana/jev-gateway) | 327 | An easy way to use jev with your coding agent for tool calling reasoning | [SAFE](https://agentskillshub.top/skill/vinilana/jev-gateway/) |
 | [miuuyy/Astra-Ares](https://github.com/miuuyy/Astra-Ares) | 315 | Adaptive reasoning effort for GPT-6 during Codex tasks, powered by Jev to reduce token usage. | [SAFE](https://agentskillshub.top/skill/miuuyy/Astra-Ares/) |
 | [lakeday-org/perch](https://github.com/lakeday-org/perch) | 308 | Semantic code and security scanner | [SAFE](https://agentskillshub.top/skill/lakeday-org/perch/) |
-| [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) | 286 | Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness | [SAFE](https://agentskillshub.top/skill/flaviomartil/herdr-jev/) |
+| [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) | 285 | Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness | [SAFE](https://agentskillshub.top/skill/flaviomartil/herdr-jev/) |
 | [Devin-AXIS/jev-dsh-decision](https://github.com/Devin-AXIS/jev-dsh-decision) | 276 | Jev DSH 决策引擎｜面向 Agent Harness 的结构化决策插件。原生支持 DeepSeek Harness，通过 iPolloWork 支持 OpenCode、Codex Harness。 | [SAFE](https://agentskillshub.top/skill/Devin-AXIS/jev-dsh-decision/) |
 | [0xNatoshi/jev-codex-router](https://github.com/0xNatoshi/jev-codex-router) | 275 | Per-turn model & reasoning routing for Codex, driven by Jev (TypeSafe System One): picks the model, thinking depth and speed mode for every turn. | [SAFE](https://agentskillshub.top/skill/0xNatoshi/jev-codex-router/) |
 | [NiazMorshed2007/jev-review](https://github.com/NiazMorshed2007/jev-review) | 265 | Local-first MCP plugin for continuous software-quality review by AI coding agents, powered by Jev. | [SAFE](https://agentskillshub.top/skill/NiazMorshed2007/jev-review/) |
@@ -353,14 +357,14 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [leepokai/jev-guard](https://github.com/leepokai/jev-guard) | 163 | Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in resu… | [SAFE](https://agentskillshub.top/skill/leepokai/jev-guard/) |
 | [Dicklesworthstone/skillranker](https://github.com/Dicklesworthstone/skillranker) | 155 | Rust CLI powered by Jev from TypeSafe.ai that ranks agent skills for the next step using live session context. Includes Claude Code hooks, structured… | [SAFE](https://agentskillshub.top/skill/Dicklesworthstone/skillranker/) |
 | [egma-ai/jev-code-reviewer](https://github.com/egma-ai/jev-code-reviewer) | 152 | Review behavior, not just diffs. Jev prioritizes human attention; OpenAI explains the changes. Local CLI + agent skill + GitHub extension. | [SAFE](https://agentskillshub.top/skill/egma-ai/jev-code-reviewer/) |
-| [mizchi/jev-lint](https://github.com/mizchi/jev-lint) | 147 | lint text in code by jev scorerer | [SAFE](https://agentskillshub.top/skill/mizchi/jev-lint/) |
+| [mizchi/jev-lint](https://github.com/mizchi/jev-lint) | 148 | lint text in code by jev scorerer | [SAFE](https://agentskillshub.top/skill/mizchi/jev-lint/) |
 | [UditAkhourii/quicksilver](https://github.com/UditAkhourii/quicksilver) | 144 | Claude Code skill: hand bulk judgment calls to Jev. 86% fewer Claude tokens on a 12-task benchmark, up to 20x faster. One-line npx install. | [SAFE](https://agentskillshub.top/skill/UditAkhourii/quicksilver/) |
 | [can1357/jegrep](https://github.com/can1357/jegrep) | 132 | Semantic grep: find code by describing what you're looking for, powered by Jev. | [SAFE](https://agentskillshub.top/skill/can1357/jegrep/) |
 | [codegirl-007/jevlint](https://github.com/codegirl-007/jevlint) | 129 | A linter to codify code taste using Jev | [SAFE](https://agentskillshub.top/skill/codegirl-007/jevlint/) |
 | [nidhi-singh02/agent-router](https://github.com/nidhi-singh02/agent-router) | 126 | CLI that picks Cursor, Claude Code, Codex, or OpenCode + model/effort for a task, then launches it. Powered by Jev and Herdr | [SAFE](https://agentskillshub.top/skill/nidhi-singh02/agent-router/) |
 | [devagrawal09/stanley-code](https://github.com/devagrawal09/stanley-code) | 120 | Bounded TypeSafe Jev workflows for coding agents. | [SAFE](https://agentskillshub.top/skill/devagrawal09/stanley-code/) |
-| [nassim-arifette/jevgrep](https://github.com/nassim-arifette/jevgrep) | 119 | Jev-powered semantic code search for coding agents — find behavior across repositories via CLI or MCP, with exact source excerpts and line numbers. | [SAFE](https://agentskillshub.top/skill/nassim-arifette/jevgrep/) |
-| [thinkany-ai/autojev](https://github.com/thinkany-ai/autojev) | 117 | The model router for AI agents. | [SAFE](https://agentskillshub.top/skill/thinkany-ai/autojev/) |
+| [nassim-arifette/jevgrep](https://github.com/nassim-arifette/jevgrep) | 120 | Jev-powered semantic code search for coding agents — find behavior across repositories via CLI or MCP, with exact source excerpts and line numbers. | [SAFE](https://agentskillshub.top/skill/nassim-arifette/jevgrep/) |
+| [thinkany-ai/autojev](https://github.com/thinkany-ai/autojev) | 116 | The model router for AI agents. | [SAFE](https://agentskillshub.top/skill/thinkany-ai/autojev/) |
 | [ellipsis-dev/blink](https://github.com/ellipsis-dev/blink) | 108 | Codebase search powered by Jev from @typesafe-ai | [SAFE](https://agentskillshub.top/skill/ellipsis-dev/blink/) |
 | [wobsoriano/oxlint-plugin-jev](https://github.com/wobsoriano/oxlint-plugin-jev) | 101 |  | [SAFE](https://agentskillshub.top/skill/wobsoriano/oxlint-plugin-jev/) |
 | [shitianfang/jev-use](https://github.com/shitianfang/jev-use) | 92 | Claude Code / Codex / pi plugin that hands agent steps needing no text output to Jev (TypeSafe's judgment model) — measured p50 ~230 ms and ~$0.02 pe… | [SAFE](https://agentskillshub.top/skill/shitianfang/jev-use/) |
@@ -426,6 +430,7 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 [Open this type on the live page, sorted by stars →](https://agentskillshub.top/best/typesafe-jev/#type-sdk)
 
 <table><tr>
+<td align="center" valign="top"><a href="https://github.com/allebee/pytest-jev"><img src="assets/previews/allebee__pytest-jev.gif" width="260" alt="allebee/pytest-jev"></a><br><sub><a href="https://github.com/allebee/pytest-jev">allebee/pytest-jev</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/gabazureus/jevextract"><img src="assets/previews/gabazureus__jevextract.jpg" width="260" alt="gabazureus/jevextract"></a><br><sub><a href="https://github.com/gabazureus/jevextract">gabazureus/jevextract</a></sub></td>
 </tr></table>
 
@@ -433,17 +438,17 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 |---|---:|---|---|
 | [realZachi/pg-jev](https://github.com/realZachi/pg-jev) | 1.4k | Ask your Postgres tables questions in plain language. A PostgreSQL extension powered by TypeSafe's Jev. | [SAFE](https://agentskillshub.top/skill/realZachi/pg-jev/) |
 | [juspay/neurolink](https://github.com/juspay/neurolink) | 183 | The pipe layer of an AI nervous system — one interface connecting provider neurons to your application, across three inference types: generate, strea… | [SAFE](https://agentskillshub.top/skill/juspay/neurolink/) |
-| [peterfriese/system-one-foundation-models](https://github.com/peterfriese/system-one-foundation-models) | 136 | A lightweight, native Swift 6 bridge integrating TypeSafe AI's Jev System One decision model into Apple's Foundation Models framework. | [SAFE](https://agentskillshub.top/skill/peterfriese/system-one-foundation-models/) |
+| [peterfriese/system-one-foundation-models](https://github.com/peterfriese/system-one-foundation-models) | 137 | A lightweight, native Swift 6 bridge integrating TypeSafe AI's Jev System One decision model into Apple's Foundation Models framework. | [SAFE](https://agentskillshub.top/skill/peterfriese/system-one-foundation-models/) |
 | [pithings/advocaat](https://github.com/pithings/advocaat) | 107 | A small, type-safe client for asking AI questions about your data, powered by TypeSafe Jev. | [SAFE](https://agentskillshub.top/skill/pithings/advocaat/) |
-| [PerryLink/jevcore](https://github.com/PerryLink/jevcore) | 93 | TypeSafe Jev for DeepSeek Harness, the Model Context Protocol, and plain Node: typed judgments instead of prose, offline by default. | [SAFE](https://agentskillshub.top/skill/PerryLink/jevcore/) |
+| [PerryLink/jevcore](https://github.com/PerryLink/jevcore) | 94 | TypeSafe Jev for DeepSeek Harness, the Model Context Protocol, and plain Node: typed judgments instead of prose, offline by default. | [SAFE](https://agentskillshub.top/skill/PerryLink/jevcore/) |
 | [RayenMlayeh/jevcrawl](https://github.com/RayenMlayeh/jevcrawl) | 89 | MCP server and CLI that crawls websites for AI agents: finds the answer page 2x more often than Crawl4AI, 10x cheaper per answer than letting Claude… | [SAFE](https://agentskillshub.top/skill/RayenMlayeh/jevcrawl/) |
 | [f/jev-leftpad](https://github.com/f/jev-leftpad) | 84 | Left-pad strings with TypeSafe AI's Jev. For reasons. | [SAFE](https://agentskillshub.top/skill/f/jev-leftpad/) |
 | [obie/ruby_decision_model](https://github.com/obie/ruby_decision_model) | 62 | Ruby client for decision models such as Typesafe Jev | [SAFE](https://agentskillshub.top/skill/obie/ruby_decision_model/) |
 | [hotchpotch/jev-reranker](https://github.com/hotchpotch/jev-reranker) | 61 | Jev-powered relevance filtering and reranking for RAG in Python. | [SAFE](https://agentskillshub.top/skill/hotchpotch/jev-reranker/) |
-| [yusukebe/hono-jev-router](https://github.com/yusukebe/hono-jev-router) | 54 | Route HTTP requests by meaning. A semantic router for Hono powered by Jev. | [SAFE](https://agentskillshub.top/skill/yusukebe/hono-jev-router/) |
 | [giuliosmall/pg_typesafe](https://github.com/giuliosmall/pg_typesafe) | 53 | Pre-alpha PostgreSQL extension for TypeSafe AI (Jev) categorical classification | [CAUTION](https://agentskillshub.top/skill/giuliosmall/pg_typesafe/) |
+| [yusukebe/hono-jev-router](https://github.com/yusukebe/hono-jev-router) | 53 | Route HTTP requests by meaning. A semantic router for Hono powered by Jev. | [SAFE](https://agentskillshub.top/skill/yusukebe/hono-jev-router/) |
 | [jkrup/jeveryword](https://github.com/jkrup/jeveryword) | 51 | Text extraction with Jev: field extraction, PII detection and exact quotes, built on TypeSafe's Jev. | [SAFE](https://agentskillshub.top/skill/jkrup/jeveryword/) |
-| [mattn/go-jev](https://github.com/mattn/go-jev) | 47 | Go SDK and CLI for TypeSafe Jev: typed decisions (yes/no, choice, score) from a model | [SAFE](https://agentskillshub.top/skill/mattn/go-jev/) |
+| [mattn/go-jev](https://github.com/mattn/go-jev) | 48 | Go SDK and CLI for TypeSafe Jev: typed decisions (yes/no, choice, score) from a model | [SAFE](https://agentskillshub.top/skill/mattn/go-jev/) |
 | [zhangcy122/OpenJev](https://github.com/zhangcy122/OpenJev) | 46 | Self-evolving cognitive decision engine & TypeSafe Jev alternative. Deliberative decision flywheel ('explore first, crystallize later' System 2→1) wi… | [SAFE](https://agentskillshub.top/skill/zhangcy122/OpenJev/) |
 | [Chuf-H/jev-tree](https://github.com/Chuf-H/jev-tree) | 45 | Jev-native probability tree and graph runtime for verifiable multi-step decision making. | [SAFE](https://agentskillshub.top/skill/Chuf-H/jev-tree/) |
 | [TypeLLM/pijev](https://github.com/TypeLLM/pijev) | 33 | Permutation Invariant Jev | [SAFE](https://agentskillshub.top/skill/TypeLLM/pijev/) |
@@ -485,6 +490,7 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 [Open this type on the live page, sorted by stars →](https://agentskillshub.top/best/typesafe-jev/#type-business)
 
 <table><tr>
+<td align="center" valign="top"><a href="https://github.com/logicore-code/TraceCell"><img src="assets/previews/logicore-code__TraceCell.jpg" width="260" alt="logicore-code/TraceCell"></a><br><sub><a href="https://github.com/logicore-code/TraceCell">logicore-code/TraceCell</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/shashikantdev3/decision-models-lab"><img src="assets/previews/shashikantdev3__decision-models-lab.jpg" width="260" alt="shashikantdev3/decision-models-lab"></a><br><sub><a href="https://github.com/shashikantdev3/decision-models-lab">shashikantdev3/decision-models-lab</a></sub></td>
 </tr></table>
 
@@ -501,12 +507,12 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | [patchy631/jev-as-judge](https://github.com/patchy631/jev-as-judge) | 73 |  | [SAFE](https://agentskillshub.top/skill/patchy631/jev-as-judge/) |
 | [shaharia-lab/jev-cli](https://github.com/shaharia-lab/jev-cli) | 49 | Command-line tool for TypeSafe AI's Jev model. Ask yes/no, multiple-choice and rubric questions about any text and get calibrated probabilities back.… | [CAUTION](https://agentskillshub.top/skill/shaharia-lab/jev-cli/) |
 | [smkrv/jev-calibrate](https://github.com/smkrv/jev-calibrate) | 34 | Calibrate Jev questions against your own labels: tune criteria on labelled examples, confirm on a held-out set, get a verdict per question. Unofficia… | [SAFE](https://agentskillshub.top/skill/smkrv/jev-calibrate/) |
-| [bl888m/jev-bot](https://github.com/bl888m/jev-bot) | 23 | JEV-powered market decision bot for stocks, crypto and memes. State in, BUY/SELL/HOLD/AVOID out, paper by default | [SAFE](https://agentskillshub.top/skill/bl888m/jev-bot/) |
+| [bl888m/jev-bot](https://github.com/bl888m/jev-bot) | 22 | JEV-powered market decision bot for stocks, crypto and memes. State in, BUY/SELL/HOLD/AVOID out, paper by default | [SAFE](https://agentskillshub.top/skill/bl888m/jev-bot/) |
 | [abhixhek/jevcal](https://github.com/abhixhek/jevcal) | 13 | Stop guessing confidence thresholds: calibrate, threshold, and drift-check typed decision models (TypeSafe Jev) against an LLM teacher. | [SAFE](https://agentskillshub.top/skill/abhixhek/jevcal/) |
 | [logicore-code/TraceCell](https://github.com/logicore-code/TraceCell) | 10 | 可追责的文档解析 Agent：用 MiniCPM-OCR 1.0 + Jev + MiniCPM-V 4.7 把 OCR 结果变成带坐标、置信度与判定状态的证据账本 | [SAFE](https://agentskillshub.top/skill/logicore-code/TraceCell/) |
 | [eminetto/typesafe-poc](https://github.com/eminetto/typesafe-poc) | 7 | Prova de Conceito do Jev, modelo da typesafe.ai | [SAFE](https://agentskillshub.top/skill/eminetto/typesafe-poc/) |
 | [zzsong1023/jev-market-reflex](https://github.com/zzsong1023/jev-market-reflex) | 7 | Fast typed AI decisions on live crypto markets using TypeSafe AI Jev. | [SAFE](https://agentskillshub.top/skill/zzsong1023/jev-market-reflex/) |
-| [shashikantdev3/decision-models-lab](https://github.com/shashikantdev3/decision-models-lab) | 5 | Learn decision models by building with them. TypeSafe Jev and Microsoft Decision-1 route support tickets in under a second for about $0.02 per 1,000… | [SAFE](https://agentskillshub.top/skill/shashikantdev3/decision-models-lab/) |
+| [shashikantdev3/decision-models-lab](https://github.com/shashikantdev3/decision-models-lab) | 6 | Learn decision models by building with them. TypeSafe Jev and Microsoft Decision-1 route support tickets in under a second for about $0.02 per 1,000… | [SAFE](https://agentskillshub.top/skill/shashikantdev3/decision-models-lab/) |
 | [klauswg/jev-guard](https://github.com/klauswg/jev-guard) | 3 | Real-time risk triage gateway for exchange deposits and withdrawals — Jev (TypeSafe System One) handles triage only; adjudication stays in determinis… | [SAFE](https://agentskillshub.top/skill/klauswg/jev-guard/) |
 
 <a id="type-consumer"></a>
@@ -517,10 +523,10 @@ On 2026-10-11 we took 12 of these projects that call the hosted Jev API and gave
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
 | [anishfn/shapeshift](https://github.com/anishfn/shapeshift) | 1.1k | An input that becomes what you mean: one text box that morphs into the right UI as you type. Powered by TypeSafe Jev, works offline. | [SAFE](https://agentskillshub.top/skill/anishfn/shapeshift/) |
-| [jev-chat/jev-chat-windows](https://github.com/jev-chat/jev-chat-windows) | 924 | JevChat-Windows：聊天窗口旁挂的回复辅助。窗口截图 + 本地离线 OCR 读对方消息 → Jev 判断意图 → 3 条候选一键填入，发送永远手动 | [SAFE](https://agentskillshub.top/skill/jev-chat/jev-chat-windows/) |
-| [shengjidaguai-china/goutoujunshi-chat](https://github.com/shengjidaguai-china/goutoujunshi-chat) | 823 | 狗头军师 Chat：Mac 微信读屏、关系分析与回复草稿悬浮窗 | [SAFE](https://agentskillshub.top/skill/shengjidaguai-china/goutoujunshi-chat/) |
+| [jev-chat/jev-chat-windows](https://github.com/jev-chat/jev-chat-windows) | 923 | JevChat-Windows：聊天窗口旁挂的回复辅助。窗口截图 + 本地离线 OCR 读对方消息 → Jev 判断意图 → 3 条候选一键填入，发送永远手动 | [SAFE](https://agentskillshub.top/skill/jev-chat/jev-chat-windows/) |
+| [shengjidaguai-china/goutoujunshi-chat](https://github.com/shengjidaguai-china/goutoujunshi-chat) | 825 | 狗头军师 Chat：Mac 微信读屏、关系分析与回复草稿悬浮窗 | [SAFE](https://agentskillshub.top/skill/shengjidaguai-china/goutoujunshi-chat/) |
 | [FerryCorleone/crush-monitor](https://github.com/FerryCorleone/crush-monitor) | 342 | Crush 好感监控器：用 Jev 分析微信聊天的情绪、意图和回复表现。本机部署，使用自己的 API Key。 | [SAFE](https://agentskillshub.top/skill/FerryCorleone/crush-monitor/) |
-| [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) | 316 | 安卓AI聊天端:开箱即聊，无损导入酒馆卡，专属RP模式，高定制主题，创造模式，RAG记忆，缓存强省用量，防空回，主动信息，前端卡支持，QQbot，AI群聊，插件系统，强兼容中转站。手机移动端原生支持，求 Star 收藏⭐Android AI Chatbox: lossless SillyTaver… | [SAFE](https://agentskillshub.top/skill/MiaoWuNYA/rikkahub-sillytavern-android/) |
+| [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) | 318 | 安卓AI聊天端:开箱即聊，无损导入酒馆卡，专属RP模式，高定制主题，创造模式，RAG记忆，缓存强省用量，防空回，主动信息，前端卡支持，QQbot，AI群聊，插件系统，强兼容中转站。手机移动端原生支持，求 Star 收藏⭐Android AI Chatbox: lossless SillyTaver… | [SAFE](https://agentskillshub.top/skill/MiaoWuNYA/rikkahub-sillytavern-android/) |
 | [Liyucheng1997/332_lab-jev-chat](https://github.com/Liyucheng1997/332_lab-jev-chat) | 176 | Jev Chat Assistant for Windows - 电脑版微信意图判断与 DeepSeek 建议回复 | [SAFE](https://agentskillshub.top/skill/Liyucheng1997/332_lab-jev-chat/) |
 | [henryklunaris/hey-jev](https://github.com/henryklunaris/hey-jev) | 135 |  | [SAFE](https://agentskillshub.top/skill/henryklunaris/hey-jev/) |
 | [w3cj/jev-chat](https://github.com/w3cj/jev-chat) | 127 | A tool calling chat bot built with Jev and no LLM. | [SAFE](https://agentskillshub.top/skill/w3cj/jev-chat/) |
@@ -549,4 +555,4 @@ Open an issue with the GitHub URL. It goes through the same review as every entr
 
 ---
 
-Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-28.
+Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-29.
