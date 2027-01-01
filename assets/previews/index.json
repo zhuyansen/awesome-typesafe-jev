@@ -9,6 +9,16 @@
   "file": "0x7067__jev-browse.gif",
   "still": "0x7067__jev-browse.jpg"
  },
+ "AIAnytime/snapcall": {
+  "repo": "AIAnytime/snapcall",
+  "url": "https://raw.githubusercontent.com/AIAnytime/snapcall/main/docs/assets/hyperparameters.jpg",
+  "alt": "Hyperparameters with explainers",
+  "score": -0.4,
+  "type": "image/jpeg",
+  "bytes": 72757,
+  "file": "AIAnytime__snapcall.jpg",
+  "still": "AIAnytime__snapcall.jpg"
+ },
  "AgriciDaniel/jev-seo": {
   "repo": "AgriciDaniel/jev-seo",
   "url": "https://raw.githubusercontent.com/AgriciDaniel/jev-seo/HEAD/docs/assets/preview-jev.jpg",
