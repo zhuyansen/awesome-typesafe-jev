@@ -319,6 +319,16 @@
   "file": "slavabars__decision-cascade.gif",
   "still": "slavabars__decision-cascade.jpg"
  },
+ "t4zxxx1/colibri-mcp": {
+  "repo": "t4zxxx1/colibri-mcp",
+  "url": "https://raw.githubusercontent.com/t4zxxx1/colibri-mcp/HEAD/docs/assets/demo-0.6.0-en.gif",
+  "alt": "Colibri opens a shop, filters, compares and picks the cheapest lamp in stock",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 4567582,
+  "file": "t4zxxx1__colibri-mcp.gif",
+  "still": "t4zxxx1__colibri-mcp.jpg"
+ },
  "taeold/djev-run": {
   "repo": "taeold/djev-run",
   "url": "https://github.com/user-attachments/assets/2e9a5321-f8a9-4734-b6f2-4d6f47193390",

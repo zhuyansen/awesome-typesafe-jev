@@ -36,6 +36,7 @@ authors and stay under the license of the project they come from. To have one re
 | `shashikantdev3__decision-models-lab.jpg` | [shashikantdev3/decision-models-lab](https://github.com/shashikantdev3/decision-models-lab) | MIT | [source](https://raw.githubusercontent.com/shashikantdev3/decision-models-lab/HEAD/docs/screenshots/desk-1440-light.png) |
 | `Sheltercosmo__jev4pg.gif` | [Sheltercosmo/jev4pg](https://github.com/Sheltercosmo/jev4pg) | Apache-2.0 | [source](https://raw.githubusercontent.com/Sheltercosmo/jev4pg/HEAD/docs/assets/product-tour.gif?v=b87ec970) |
 | `slavabars__decision-cascade.gif` | [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade) | Apache-2.0 | [source](https://raw.githubusercontent.com/slavabars/decision-cascade/main/examples/games/chess/demo.gif) |
+| `t4zxxx1__colibri-mcp.gif` | [t4zxxx1/colibri-mcp](https://github.com/t4zxxx1/colibri-mcp) | MIT | [source](https://raw.githubusercontent.com/t4zxxx1/colibri-mcp/HEAD/docs/assets/demo-0.6.0-en.gif) |
 | `taeold__djev-run.gif` | [taeold/djev-run](https://github.com/taeold/djev-run) | Apache-2.0 | [source](https://github.com/user-attachments/assets/2e9a5321-f8a9-4734-b6f2-4d6f47193390) |
 | `tamkimd__tamev.gif` | [tamkimd/tamev](https://github.com/tamkimd/tamev) | Apache-2.0 | [source](https://raw.githubusercontent.com/tamkimd/tamev/HEAD/assets/demo.gif) |
 | `Todmy__jevqa.gif` | [Todmy/jevqa](https://github.com/Todmy/jevqa) | MIT | [source](https://raw.githubusercontent.com/Todmy/jevqa/HEAD/docs/demo.gif) |
